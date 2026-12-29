@@ -4,8 +4,7 @@
 <p align="center">PhD researcher · Electronics and Communication Technology · Gauhati University</p>
 <p align="center"><a href="#pinehold">Pinehold</a> &nbsp; ✦ &nbsp; <a href="#pocketlab">PocketLab</a> &nbsp; ✦ &nbsp; <a href="#preprints">Preprints</a></p>
 
-I study how neural networks learn, especially what the geometry around a trained model tells us about optimization. I also build games and tools for running experiments on local hardware.
-
+I find geometry and looking looking graphs fascinating...
 ## Pinehold
 
 **Survival game &nbsp; · &nbsp; Human–AI interaction &nbsp; · &nbsp; Android and desktop**
