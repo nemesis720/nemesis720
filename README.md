@@ -1,6 +1,5 @@
 <img width="100%" src="https://raw.githubusercontent.com/nemesis720/nemesis720/main/Sakir-Study.webp" alt="Animated Gothic study by lamplight">
 
-<h1 align="center">Md Sakir Ahmed</h1>
 <p align="center">PhD researcher · Electronics and Communication Technology · Gauhati University</p>
 <p align="center"><a href="#pinehold">Pinehold</a> &nbsp; ✦ &nbsp; <a href="#pocketlab">PocketLab</a> &nbsp; ✦ &nbsp; <a href="#preprints">Preprints</a></p>
 
