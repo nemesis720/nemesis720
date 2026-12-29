@@ -4,7 +4,7 @@
 <p align="center">PhD researcher · Electronics and Communication Technology · Gauhati University</p>
 <p align="center"><a href="#pinehold">Pinehold</a> &nbsp; ✦ &nbsp; <a href="#pocketlab">PocketLab</a> &nbsp; ✦ &nbsp; <a href="#preprints">Preprints</a></p>
 
-I find geometry and looking looking graphs fascinating...
+I find geometry and cool looking graphs fascinating...
 ## Pinehold
 
 **Survival game &nbsp; · &nbsp; Human–AI interaction &nbsp; · &nbsp; Android and desktop**
