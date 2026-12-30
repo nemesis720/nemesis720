@@ -31,7 +31,13 @@ An offline survival game for desktop and Android. You scavenge, build a shelter 
 
 Lets me walk away from my desk while an experiment runs. The notebook runs on a Windows PC (CPU, CUDA or DirectML), and I check plots and run cells from my phone. There's a [phone demo](https://github.com/nemesis720/PocketLab/blob/main/docs/phone-demo.mp4).
 
+<a href="https://github.com/nemesis720/PocketLab"><img width="100%" src="./figures/pocketlab.webp" alt="Pixel art for PocketLab: an empty chair at a desk by a rainy window, with a plot still being drawn on the monitor"></a>
+
+<details>
+<summary>Screenshots</summary>
+<br>
 <a href="https://github.com/nemesis720/PocketLab"><img width="100%" src="./screenshots/pocketlab.webp" alt="PocketLab: a notebook plotting a damped signal on a PC, and a phone showing its own notebook with the same kind of plot"></a>
+</details>
 
 <br>
 
@@ -39,7 +45,13 @@ Lets me walk away from my desk while an experiment runs. The notebook runs on a 
 
 A notes app for Android that asks for no permissions and never goes online. There's no backup either, so uninstalling it deletes your notes. [Download 1.2.2](https://github.com/nemesis720/paperfin/releases/tag/1.2.2).
 
+<a href="https://github.com/nemesis720/paperfin"><img width="100%" src="./figures/paperfin.webp" alt="Pixel art for PaperFin: an origami fish floating across a pond under a full moon"></a>
+
+<details>
+<summary>Screenshots</summary>
+<br>
 <a href="https://github.com/nemesis720/paperfin"><img width="100%" src="./screenshots/paperfin.webp" alt="PaperFin: the empty notebook with its low-poly fish, a list of notes, and the editor"></a>
+</details>
 
 <br>
 
