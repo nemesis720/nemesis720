@@ -149,3 +149,7 @@ The idea on toy data (not the diabetes data): three simple models, then one that
 ### Certifications
 
 The [full list](./Certifications/) has links to the ones that can be checked online.
+
+### Credits
+
+The storm animation, the pixel scenes and the research figures are drawn by [code in this repo](./figures/). I directed them, and Anthropic's Claude wrote the code. The artwork is licensed under [CC BY 4.0](./LICENSE-ART.md).
