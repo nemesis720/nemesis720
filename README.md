@@ -5,30 +5,128 @@
 I started in chemistry and now study how neural networks learn. I build tools to follow experiments away from my desk and use game development to explore how people and AI work together.
 
 <a name="software"></a>
-<img width="100%" alt="Software" src="./portfolio/software.svg">
-<a href="https://github.com/nemesis720/pinehold-research#play"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nemesis720/nemesis720/main/portfolio/pinehold-mobile.svg"><img width="100%" src="./portfolio/pinehold.svg" alt="Pinehold · I built this survival game to study how a designer and AI assistants make decisions together. Pick a campsite, gather supplies before nightfall and wire your settlement into a shared power grid. · Explore the game ↗"></picture></a>
-<a href="https://github.com/nemesis720/PocketLab/blob/main/docs/phone-demo.mp4"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nemesis720/nemesis720/main/portfolio/pocketlab-mobile.svg"><img width="100%" src="./portfolio/pocketlab.svg" alt="PocketLab · I wanted to check on a running experiment without sitting at my desk. Start a Python notebook on Windows, pair an Android phone by QR code and run the next cell in the same session. · Watch the phone demo ↗"></picture></a>
-<a href="https://github.com/nemesis720/paperfin/releases/tag/1.2.2"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nemesis720/nemesis720/main/portfolio/paperfin-mobile.svg"><img width="100%" src="./portfolio/paperfin.svg" alt="PaperFin · I wanted a quiet place to write. PaperFin keeps notes and checklists on your Android device, works offline and requests no permissions. · Get the Android app ↗"></picture></a>
+
+## Software
+
+<img align="left" width="35%" src="./portfolio/pinehold-art.svg" alt="">
+
+**Pinehold**
+
+In this offline survival game, you choose a campsite, scavenge supplies and build a shelter before nightfall. As your settlement grows, you connect solar plants, workshops and defenses to a shared power grid. I preserved version 7.0.1 to study how my design decisions evolved while working with AI assistants.
+
+[Play on desktop or Android](https://github.com/nemesis720/pinehold-research#play) · [Source code](https://github.com/nemesis720/pinehold-research)
+
+<br clear="both">
+
+<img align="left" width="35%" src="./portfolio/pocketlab-art.svg" alt="">
+
+**PocketLab**
+
+I built PocketLab so I could leave my desk while an experiment was running. Start a Python notebook on Windows, pair your Android phone by QR code and check plots or run the next cell in the same session. The PC handles the computation using its CPU, NVIDIA CUDA or AMD DirectML.
+
+[Set up PocketLab](https://github.com/nemesis720/PocketLab#first-run) · [Watch the phone demo](https://github.com/nemesis720/PocketLab/blob/main/docs/phone-demo.mp4)
+
+<br clear="both">
+
+<img align="left" width="35%" src="./portfolio/paperfin-art.svg" alt="">
+
+**PaperFin**
+
+PaperFin is an offline notebook for Android. You can pin frequently used notes, create checklists and choose a theme and accent color. It requests no Android permissions and stores everything on your device. Version 1.2.2 has no cloud sync or backup, so uninstalling it removes your notes.
+
+[Get PaperFin 1.2.2](https://github.com/nemesis720/paperfin/releases/tag/1.2.2) · [Source code](https://github.com/nemesis720/paperfin)
+
+<br clear="both">
 
 <a name="papers"></a>
-<img width="100%" alt="Papers" src="./portfolio/papers.svg">
-<a href="https://doi.org/10.1007/978-981-96-7742-9_6"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nemesis720/nemesis720/main/portfolio/sql-mobile.svg"><img width="100%" src="./portfolio/sql.svg" alt="Springer · 2026 · Presented at ICDEC 2024 · Advancements in SQL Query Generation Schemes in the Field of Natural Language Processing: A Comprehensive Overview · How do systems translate a question in ordinary language into a structured database query? · Read publication ↗"></picture></a>
-<a href="https://doi.org/10.1007/978-981-97-3601-0_4"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nemesis720/nemesis720/main/portfolio/heart-mobile.svg"><img width="100%" src="./portfolio/heart.svg" alt="Springer · NICEDT 2024 · A Comprehensive Investigation on the Performance of Traditional Machine Learning in Comparison to Deep Learning for Early Cardiovascular Disease Diagnosis · A comparison of classical and deep learning models for identifying cardiovascular disease early. · Read publication ↗"></picture></a>
-<a href="https://doi.org/10.4018/979-8-3693-2260-4.ch001"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nemesis720/nemesis720/main/portfolio/diabetes-mobile.svg"><img width="100%" src="./portfolio/diabetes.svg" alt="IGI Global · Book chapter · 2024 · A Comprehensive Approach for Using Hybrid Ensemble Methods for Diabetes Detection · This chapter explores how stacking combines predictions from multiple classifiers for diabetes detection. · Read publication ↗"></picture></a>
+
+## Published work
+
+<img align="right" width="26%" src="./portfolio/sql-art.svg" alt="">
+
+**Advancements in SQL Query Generation Schemes in the Field of Natural Language Processing: A Comprehensive Overview**
+
+A request such as “Which customers placed the most orders?” leaves the database tables and joins unstated. This review examines how natural language processing methods translate such questions into SQL.
+
+[Springer · 2026 · Presented at ICDEC 2024 ↗](https://doi.org/10.1007/978-981-96-7742-9_6)
+
+<br clear="both">
+
+<img align="right" width="26%" src="./portfolio/heart-art.svg" alt="">
+
+**A Comprehensive Investigation on the Performance of Traditional Machine Learning in Comparison to Deep Learning for Early Cardiovascular Disease Diagnosis**
+
+This study compares traditional machine learning and deep learning for early cardiovascular disease detection. It examines how the choice of model affects the ability to distinguish cases from non-cases.
+
+[Springer · NICEDT 2024 ↗](https://doi.org/10.1007/978-981-97-3601-0_4)
+
+<br clear="both">
+
+<img align="right" width="26%" src="./portfolio/diabetes-art.svg" alt="">
+
+**A Comprehensive Approach for Using Hybrid Ensemble Methods for Diabetes Detection**
+
+This chapter examines whether combining the predictions of several classifiers can improve diabetes detection. It explores stacking, where a second model learns how to use the predictions of the individual classifiers.
+
+[IGI Global · Book chapter · 2024 ↗](https://doi.org/10.4018/979-8-3693-2260-4.ch001)
+
+<br clear="both">
 
 <a name="preprints"></a>
-<img width="100%" alt="Preprints" src="./portfolio/preprints.svg">
-<a href="https://arxiv.org/abs/2612.43314"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nemesis720/nemesis720/main/portfolio/fisher-mobile.svg"><img width="100%" src="./portfolio/fisher.svg" alt="arXiv · December 2026 · Fisher-Geometric Sharpness, Local SGD Fluctuations, and the Effect of Fisher Diagonalization · How does replacing the full Fisher matrix with its diagonal change measurements of local sharpness near a trained network? · Read preprint ↗"></picture></a>
-<a href="https://arxiv.org/abs/2606.20469"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nemesis720/nemesis720/main/portfolio/sgd-mobile.svg"><img width="100%" src="./portfolio/sgd.svg" alt="arXiv · June 2026 · Earlier study · Fisher-Geometric Sharpness and the Implicit Bias of SGD toward Flat Minima · This earlier study asks whether SGD favors minima that appear flat in Fisher geometry. The December preprint revises its central claim. · Read preprint ↗"></picture></a>
+
+## Preprints
+
+<img align="right" width="26%" src="./portfolio/fisher-art.svg" alt="">
+
+**Fisher-Geometric Sharpness, Local SGD Fluctuations, and the Effect of Fisher Diagonalization**
+
+I compare sharpness measurements made with the full Fisher matrix and its diagonal approximation at trained checkpoints. The study also examines how these measurements relate to local fluctuations in stochastic gradient descent.
+
+[arXiv · December 2026 ↗](https://arxiv.org/abs/2612.43314)
+
+<br clear="both">
+
+<img align="right" width="26%" src="./portfolio/sgd-art.svg" alt="">
+
+**Fisher-Geometric Sharpness and the Implicit Bias of SGD toward Flat Minima**
+
+This earlier study asks whether stochastic gradient descent favors minima that appear flat when measured using Fisher geometry. The December preprint revises the main claim and narrows the analysis to local behavior near trained checkpoints.
+
+[arXiv · June 2026 · Earlier study ↗](https://arxiv.org/abs/2606.20469)
+
+<br clear="both">
 
 <a name="ongoing"></a>
-<img width="100%" alt="Ongoing projects" src="./portfolio/ongoing.svg">
-<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nemesis720/nemesis720/main/portfolio/logic-mobile.svg"><img width="100%" src="./portfolio/logic.svg" alt="Paraconsistent systems · How can a system reason with conflicting evidence without accepting every conclusion?"></picture>
-<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nemesis720/nemesis720/main/portfolio/mad-mobile.svg"><img width="100%" src="./portfolio/mad.svg" alt="The MAD paper · A work in progress comparing two measures of curvature around trained networks."></picture>
-<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nemesis720/nemesis720/main/portfolio/baddie-mobile.svg"><img width="100%" src="./portfolio/baddie.svg" alt="BADDIE GPT · Can a compact language model stay in character through a long conversation? · Coming soon"></picture>
+
+## Ongoing projects
+
+<img align="left" width="23%" src="./portfolio/logic-art.svg" alt="">
+
+**Paraconsistent systems**
+
+What should a reasoning system do when two sources disagree? I’m exploring how it can retain conflicting statements and still draw useful conclusions about unrelated questions.
+
+<br clear="both">
+
+<img align="left" width="23%" src="./portfolio/mad-art.svg" alt="">
+
+**The MAD paper**
+
+I’m comparing two ways of measuring curvature around a trained neural network. The current question is how to summarize the differences between the measurements across directions.
+
+<br clear="both">
+
+<img align="left" width="23%" src="./portfolio/baddie-art.svg" alt="">
+
+**BADDIE GPT · Coming soon**
+
+Can a smaller language model stay in character through a long conversation? I’m testing how reducing numerical precision affects personality, repetition and consistency, alongside memory use and response speed.
+
+<br clear="both">
 
 <a name="background"></a>
-<img width="100%" alt="Experience" src="./portfolio/background.svg">
+
+## Experience
 
 **Research Assistant · Gauhati University**  
 Dec 2024 – Dec 2025
@@ -56,7 +154,8 @@ Jan 2024 – Jun 2024
 
 
 <a name="education"></a>
-<img width="100%" alt="Education" src="./portfolio/education.svg">
+
+## Education
 
 - **PhD in Electronics and Communication Technology**  
   Gauhati University · 2025 – Present
