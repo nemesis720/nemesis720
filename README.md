@@ -1,7 +1,19 @@
 <picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./figures/grassland-phone-still.webp">
   <source media="(prefers-reduced-motion: reduce)" srcset="./figures/grassland-still.webp">
-  <img width="100%" src="./figures/grassland.webp" alt="Long grass bending in waves under a storm. The field runs to the horizon in every direction, with rain, low fog and one distant lightning strike.">
+  <source media="(max-width: 600px)" srcset="./figures/grassland-phone.webp">
+  <img width="100%" src="./figures/grassland.webp" alt="Md Sakir Ahmed. PhD researcher at Gauhati University. Machine learning, computer vision and NLP. Behind the text, long grass bends in waves under a storm and fades to black on the left.">
 </picture>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/md-sakir-ahmed-17a334237/">LinkedIn</a> &emsp;
+  <a href="https://orcid.org/0009-0009-7481-0835">ORCID</a> &emsp;
+  <a href="#papers">Papers</a> &emsp;
+  <a href="#ongoing-projects">Ongoing&nbsp;projects</a> &emsp;
+  <a href="#software">Software</a> &emsp;
+  <a href="#experience">Experience</a> &emsp;
+  <a href="#certifications">Certifications</a>
+</p>
 
 I'm a PhD student at Gauhati University, working on information geometry, optimization and deep learning theory. I started out in chemistry.
 
@@ -11,10 +23,6 @@ I'm a PhD student at Gauhati University, working on information geometry, optimi
 </picture>
 
 A toy version of what I work on. The line is SGD settling into a minimum. The solid ellipse measures distance there with the full Fisher matrix, and the dashed one keeps only its diagonal, which is the usual shortcut. The shortcut loses the tilt of the valley. ([Code for this figure](./figures/fisher.py))
-
-[LinkedIn](https://www.linkedin.com/in/md-sakir-ahmed-17a334237/), [ORCID](https://orcid.org/0009-0009-7481-0835)
-
-<a name="papers"></a>
 
 ## Research
 
@@ -78,9 +86,7 @@ Compares single classifiers with a stacked model that learns how to combine them
 
 The idea on toy data (not the diabetes data): three simple models, then one that learns how to weigh them.
 
-<a name="ongoing"></a>
-
-### In progress
+### Ongoing projects
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./figures/ongoing-dark.svg">
@@ -90,8 +96,6 @@ The idea on toy data (not the diabetes data): three simple models, then one that
 - **The MAD paper** (left). Two ways of measuring curvature around a trained network disagree by direction. I'm working out how to summarize that disagreement.
 - **Paraconsistent systems** (middle). How a reasoning system can hold two conflicting statements and still say something useful about everything else. Belnap's logic, drawn here, does it by letting a statement be both true and false.
 - **BADDIE GPT** (right). Whether a small language model stays in character over a long conversation once you round its weights to fewer bits.
-
-<a name="software"></a>
 
 ## Software
 
@@ -107,9 +111,7 @@ The idea on toy data (not the diabetes data): three simple models, then one that
 
 **[PaperFin](https://github.com/nemesis720/paperfin)** is a notes app for Android that asks for no permissions and never goes online. There's no backup either, so uninstalling it deletes your notes. [Download 1.2.2](https://github.com/nemesis720/paperfin/releases/tag/1.2.2).
 
-<a name="background"></a>
-
-## Background
+## Experience
 
 <table>
 <tr><td>2025 to now</td><td><b>PhD, Electronics and Communication Technology</b>, Gauhati University</td></tr>
@@ -120,4 +122,6 @@ The idea on toy data (not the diabetes data): three simple models, then one that
 <tr><td>2019 to 2022</td><td><b>BSc Chemistry (Honours)</b>, Pragjyotish College. CGPA 7.9</td></tr>
 </table>
 
-[Certifications](./Certifications/)
+### Certifications
+
+The [full list](./Certifications/) has links to the ones that can be checked online.
