@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 322" stroke-linejoin="round" stroke-linecap="round">
+<text x="90.0" y="28.0" fill="#9198a1" font-size="20" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" text-anchor="start" textLength="52" lengthAdjust="spacingAndGlyphs">Which</text>
+<text x="154.0" y="28.0" fill="#e6edf3" font-size="20" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" text-anchor="start" textLength="96" lengthAdjust="spacingAndGlyphs">customers</text>
+<text x="262.0" y="28.0" fill="#9198a1" font-size="20" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" text-anchor="start" textLength="62" lengthAdjust="spacingAndGlyphs">placed</text>
+<text x="336.0" y="28.0" fill="#9198a1" font-size="20" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" text-anchor="start" textLength="30" lengthAdjust="spacingAndGlyphs">the</text>
+<text x="378.0" y="28.0" fill="#e6edf3" font-size="20" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" text-anchor="start" textLength="44" lengthAdjust="spacingAndGlyphs">most</text>
+<text x="434.0" y="28.0" fill="#e6edf3" font-size="20" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" text-anchor="start" textLength="66" lengthAdjust="spacingAndGlyphs">orders?</text>
+<path d="M154 36H250" stroke="#4cc38a" stroke-width="2.5" fill="none" />
+<path d="M202.0 38C202.0 90 190 152 240 152" stroke="#4cc38a" stroke-width="2" fill="none" />
+<path d="M378 36H422" stroke="#4cc38a" stroke-width="2.5" fill="none" />
+<path d="M400.0 38C440.0 80 560 70 560 169S522 272 482 272" stroke="#4cc38a" stroke-width="2" fill="none" />
+<path d="M434 36H500" stroke="#4cc38a" stroke-width="2.5" fill="none" />
+<path d="M467.0 38C507.0 80 500 70 500 124S431 182 391 182" stroke="#4cc38a" stroke-width="2" fill="none" />
+<text x="250.0" y="128.0" fill="#e6edf3" font-size="17" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" text-anchor="start" textLength="132.6" lengthAdjust="spacingAndGlyphs">SELECT c.name</text>
+<text x="250.0" y="158.0" fill="#e6edf3" font-size="17" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" text-anchor="start" textLength="163.2" lengthAdjust="spacingAndGlyphs">FROM customers c</text>
+<text x="250.0" y="188.0" fill="#e6edf3" font-size="17" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" text-anchor="start" textLength="132.6" lengthAdjust="spacingAndGlyphs">JOIN orders o</text>
+<text x="270.4" y="218.0" fill="#f07ab8" font-size="17" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" text-anchor="start" textLength="234.6" lengthAdjust="spacingAndGlyphs">ON o.customer_id = c.id</text>
+<text x="250.0" y="248.0" fill="#f07ab8" font-size="17" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" text-anchor="start" textLength="214.2" lengthAdjust="spacingAndGlyphs">GROUP BY c.id, c.name</text>
+<text x="250.0" y="278.0" fill="#e6edf3" font-size="17" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" text-anchor="start" textLength="224.4" lengthAdjust="spacingAndGlyphs">ORDER BY COUNT(*) DESC</text>
+<text x="250.0" y="308.0" fill="#e6edf3" font-size="17" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" text-anchor="start" textLength="71.4" lengthAdjust="spacingAndGlyphs">LIMIT 1</text>
+<text x="216.0" y="224.0" fill="#f07ab8" font-size="16" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" text-anchor="end" >The question never</text>
+<text x="216.0" y="244.0" fill="#f07ab8" font-size="16" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" text-anchor="end" >mentions these</text>
+<path d="M236 204H228V252H236" stroke="#f07ab8" stroke-width="2" fill="none" />
+</svg>

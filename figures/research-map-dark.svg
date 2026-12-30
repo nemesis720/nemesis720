@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 350" stroke-linejoin="round" stroke-linecap="round">
+<path d="M170 74C185.0 74 185.0 34 200 34" stroke="#30363d" stroke-width="1.5" fill="none" />
+<path d="M170 74C185.0 74 185.0 74 200 74" stroke="#30363d" stroke-width="1.5" fill="none" />
+<path d="M170 74C185.0 74 185.0 114 200 114" stroke="#30363d" stroke-width="1.5" fill="none" />
+<path d="M170 190C185.0 190 185.0 170 200 170" stroke="#30363d" stroke-width="1.5" fill="none" />
+<path d="M170 190C185.0 190 185.0 210 200 210" stroke="#30363d" stroke-width="1.5" fill="none" />
+<path d="M170 266C185.0 266 185.0 250 200 250" stroke="#30363d" stroke-width="1.5" fill="none" />
+<path d="M170 266C185.0 266 185.0 286 200 286" stroke="#30363d" stroke-width="1.5" fill="none" />
+<path d="M170 326C185.0 326 185.0 326 200 326" stroke="#30363d" stroke-width="1.5" fill="none" />
+<path d="M370 34C408.0 34 408.0 34 446 34" stroke="#4cc38a" stroke-width="1.5" fill="none" />
+<path d="M370 74C408.0 74 408.0 34 446 34" stroke="#4cc38a" stroke-width="1.5" fill="none" />
+<path d="M370 34C408.0 34 408.0 74 446 74" stroke="#4cc38a" stroke-width="1.5" fill="none" />
+<path d="M370 74C408.0 74 408.0 74 446 74" stroke="#4cc38a" stroke-width="1.5" fill="none" />
+<path d="M370 114C408.0 114 408.0 74 446 74" stroke="#4cc38a" stroke-width="1.5" fill="none" />
+<path d="M370 114C408.0 114 408.0 114 446 114" stroke="#f07ab8" stroke-width="1.5" fill="none" />
+<path d="M370 74C408.0 74 408.0 114 446 114" stroke="#f07ab8" stroke-width="1.5" fill="none" />
+<path d="M370 170C408.0 170 408.0 170 446 170" stroke="#4cc38a" stroke-width="1.5" fill="none" />
+<path d="M370 210C408.0 210 408.0 210 446 210" stroke="#4cc38a" stroke-width="1.5" fill="none" />
+<path d="M370 250C408.0 250 408.0 250 446 250" stroke="#4cc38a" stroke-width="1.5" fill="none" />
+<path d="M370 286C408.0 286 408.0 286 446 286" stroke="#f07ab8" stroke-width="1.5" fill="none" />
+<path d="M370 326C408.0 326 408.0 326 446 326" stroke="#f07ab8" stroke-width="1.5" fill="none" />
+<text x="0.0" y="79.0" fill="#e6edf3" font-size="15.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" text-anchor="start" font-weight="600">Geometry of learning</text>
+<text x="0.0" y="195.0" fill="#e6edf3" font-size="15.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" text-anchor="start" font-weight="600">Machine learning</text>
+<text x="0.0" y="271.0" fill="#e6edf3" font-size="15.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" text-anchor="start" font-weight="600">Language</text>
+<text x="0.0" y="331.0" fill="#e6edf3" font-size="15.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" text-anchor="start" font-weight="600">Logic</text>
+<text x="208.0" y="39.0" fill="#e6edf3" font-size="15.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" text-anchor="start" >SGD and flat minima</text>
+<text x="208.0" y="79.0" fill="#e6edf3" font-size="15.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" text-anchor="start" >Fisher information</text>
+<text x="208.0" y="119.0" fill="#e6edf3" font-size="15.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" text-anchor="start" >Curvature estimates</text>
+<text x="208.0" y="175.0" fill="#e6edf3" font-size="15.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" text-anchor="start" >Stacked ensembles</text>
+<text x="208.0" y="215.0" fill="#e6edf3" font-size="15.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" text-anchor="start" >Model comparison</text>
+<text x="208.0" y="255.0" fill="#e6edf3" font-size="15.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" text-anchor="start" >Text to SQL</text>
+<text x="208.0" y="291.0" fill="#e6edf3" font-size="15.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" text-anchor="start" >Low-precision LLMs</text>
+<text x="208.0" y="331.0" fill="#e6edf3" font-size="15.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" text-anchor="start" >Paraconsistency</text>
+<circle cx="452.0" cy="34.0" r="5" fill="#4cc38a" stroke="#4cc38a" stroke-width="2"/>
+<text x="464.0" y="39.0" fill="#e6edf3" font-size="15.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" text-anchor="start" >Preprint, June 2026</text>
+<circle cx="452.0" cy="74.0" r="5" fill="#4cc38a" stroke="#4cc38a" stroke-width="2"/>
+<text x="464.0" y="79.0" fill="#e6edf3" font-size="15.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" text-anchor="start" >Preprint, Dec 2026</text>
+<circle cx="452.0" cy="114.0" r="5" fill="#0d1117" stroke="#f07ab8" stroke-width="2"/>
+<text x="464.0" y="119.0" fill="#e6edf3" font-size="15.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" text-anchor="start" >The MAD paper</text>
+<circle cx="452.0" cy="170.0" r="5" fill="#4cc38a" stroke="#4cc38a" stroke-width="2"/>
+<text x="464.0" y="175.0" fill="#e6edf3" font-size="15.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" text-anchor="start" >Diabetes, 2024</text>
+<circle cx="452.0" cy="210.0" r="5" fill="#4cc38a" stroke="#4cc38a" stroke-width="2"/>
+<text x="464.0" y="215.0" fill="#e6edf3" font-size="15.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" text-anchor="start" >Heart disease, 2024</text>
+<circle cx="452.0" cy="250.0" r="5" fill="#4cc38a" stroke="#4cc38a" stroke-width="2"/>
+<text x="464.0" y="255.0" fill="#e6edf3" font-size="15.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" text-anchor="start" >SQL review, 2026</text>
+<circle cx="452.0" cy="286.0" r="5" fill="#0d1117" stroke="#f07ab8" stroke-width="2"/>
+<text x="464.0" y="291.0" fill="#e6edf3" font-size="15.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" text-anchor="start" >BADDIE GPT</text>
+<circle cx="452.0" cy="326.0" r="5" fill="#0d1117" stroke="#f07ab8" stroke-width="2"/>
+<text x="464.0" y="331.0" fill="#e6edf3" font-size="15.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" text-anchor="start" >Paraconsistent systems</text>
+</svg>

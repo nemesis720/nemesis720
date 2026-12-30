@@ -11,22 +11,50 @@ A toy version of what I work on. The line is SGD settling into a minimum. The so
 
 <a name="papers"></a>
 
-## Papers
+## Research
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./figures/research-map-dark.svg">
+  <img width="640" src="./figures/research-map-light.svg" alt="Map linking topics to subtopics to papers. Geometry of learning leads to the June and December 2026 preprints and the MAD paper. Machine learning leads to the diabetes and heart disease papers. Language leads to the SQL review and BADDIE GPT. Logic leads to paraconsistent systems.">
+</picture>
+
+Filled dots are out. Open ones are still in progress.
+
+### Papers
 
 **[Fisher-Geometric Sharpness, Local SGD Fluctuations, and the Effect of Fisher Diagonalization](https://arxiv.org/abs/2612.43314)**<br>
 Md Sakir Ahmed, Kumaresh Sarmah. arXiv preprint, December 2026.
 
-How much does the diagonal shortcut change a curvature measurement? At three CIFAR-10 checkpoints, eigenvalues measured with the full Fisher matrix were off from 1 by 0.0139 on average. With the diagonal, they were off by 161.93. The size of that gap depends heavily on where you look: more than 11,000 times in one subspace, about 3 to 4 times in a random one.
+How much does the diagonal shortcut change a curvature measurement? If the Fisher matrix matches the curvature, the eigenvalues we measure should all be 1.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./figures/deviation-dark.svg">
+  <img width="640" src="./figures/deviation-light.svg" alt="Dot plot on a log scale. In directions picked by the Fisher matrix, the full Fisher is off by about 0.014, the diagonal by about 160, and the rescaled diagonal by about 1.2. In random directions, the full Fisher is off by about 0.07 and the diagonal by about 0.26.">
+</picture>
+
+Three CIFAR-10 checkpoints, 24 directions each. The diagonal is off by about 160 in the directions the Fisher matrix picks out. Most of that is scale: one rescaling factor brings it down to about 1.2. In random directions the gap is only 3 to 4 times. So the answer depends on where you look. (Tables 14 and 17 in the paper.)
 
 **[Fisher-Geometric Sharpness and the Implicit Bias of SGD toward Flat Minima](https://arxiv.org/abs/2606.20469)**<br>
 Md Sakir Ahmed, Kumaresh Sarmah, Hemen Dutta. arXiv preprint, June 2026.
 
-Our first attempt at this question. The December paper revises and replaces its main claim, so read that one first.
+Our first attempt at this question. The December paper revises and replaces its main claim, so read that one first. The starting point still holds:
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./figures/rescaling-dark.svg">
+  <img width="640" src="./figures/rescaling-light.svg" alt="Contours of a loss with two weights. Two points on the same valley floor compute the same function. Plain sharpness is 2.0 at one and 9.1 at the other. Sharpness relative to the Fisher matrix is 1 at both.">
+</picture>
+
+A network with two weights, where only their product matters. Both dots are the same function, but one looks over four times sharper. Measured relative to the Fisher matrix, they are equal.
 
 **[Advancements in SQL Query Generation Schemes in the Field of Natural Language Processing: A Comprehensive Overview](https://doi.org/10.1007/978-981-96-7742-9_6)**<br>
 Md Sakir Ahmed, Abhishek Khajuria, Manas Jyoti Gogoi, Palash Jyoti Goswami, Penugonda Gowri Shankar, Pranjal Barman, Debajit Sarma. ICDEC 2024, Springer, 2026.
 
-A review of methods that turn plain-language questions into SQL, from Seq2SQL to transformers.
+A review of methods that turn plain-language questions into SQL, from Seq2SQL to transformers. Part of what makes it hard is what people leave out:
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./figures/sql-dark.svg">
+  <img width="640" src="./figures/sql-light.svg" alt="The question Which customers placed the most orders, linked to the SQL that answers it. The join condition and the GROUP BY are marked as never mentioned in the question.">
+</picture>
 
 **[A Comprehensive Investigation on the Performance of Traditional Machine Learning in Comparison to Deep Learning for Early Cardiovascular Disease Diagnosis](https://doi.org/10.1007/978-981-97-3601-0_4)**<br>
 Md. Sakir Ahmed, Gypsy Nandi, Abhijit Bora. NICEDT 2024, Springer.
@@ -38,13 +66,25 @@ Md Sakir Ahmed, Abhijit Bora. Book chapter, IGI Global, 2024.
 
 Compares single classifiers with a stacked model that learns how to combine them.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./figures/stacking-dark.svg">
+  <img width="640" src="./figures/stacking-light.svg" alt="Four panels of the same two-colour toy data. Logistic regression, naive Bayes and a small tree each draw a different boundary. The fourth panel shows the boundary of a stack of all three.">
+</picture>
+
+The idea on toy data (not the diabetes data): three simple models, then one that learns how to weigh them.
+
 <a name="ongoing"></a>
 
 ### In progress
 
-- **The MAD paper.** Two ways of measuring curvature around a trained network disagree by direction. I'm working out how to summarize that disagreement.
-- **Paraconsistent systems.** How a reasoning system can hold two conflicting statements and still say something useful about everything else.
-- **BADDIE GPT.** Whether a small language model stays in character over a long conversation once you cut its numerical precision.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./figures/ongoing-dark.svg">
+  <img width="640" src="./figures/ongoing-light.svg" alt="Three small drawings: a dashed circle against a pinched solid curve, a diamond of the truth values both, true, false and neither, and a smooth wave against its stepped version.">
+</picture>
+
+- **The MAD paper** (left). Two ways of measuring curvature around a trained network disagree by direction. I'm working out how to summarize that disagreement.
+- **Paraconsistent systems** (middle). How a reasoning system can hold two conflicting statements and still say something useful about everything else. Belnap's logic, drawn here, does it by letting a statement be both true and false.
+- **BADDIE GPT** (right). Whether a small language model stays in character over a long conversation once you round its weights to fewer bits.
 
 <a name="software"></a>
 
