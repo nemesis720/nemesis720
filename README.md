@@ -15,7 +15,7 @@
   <a href="#certifications">Certifications</a>
 </p>
 
-I'm a PhD student at Gauhati University, working on information geometry, optimization and deep learning theory. I started out in chemistry.
+I'm a PhD student at Gauhati University, working on information geometry, optimization and deep learning theory. I like to do a lot of random stuff.
 
 ## Software
 
