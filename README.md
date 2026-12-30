@@ -8,14 +8,42 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/md-sakir-ahmed-17a334237/">LinkedIn</a> &emsp;
   <a href="https://orcid.org/0009-0009-7481-0835">ORCID</a> &emsp;
+  <a href="#software">Software</a> &emsp;
   <a href="#papers">Papers</a> &emsp;
   <a href="#ongoing-projects">Ongoing&nbsp;projects</a> &emsp;
-  <a href="#software">Software</a> &emsp;
   <a href="#experience">Experience</a> &emsp;
   <a href="#certifications">Certifications</a>
 </p>
 
 I'm a PhD student at Gauhati University, working on information geometry, optimization and deep learning theory. I started out in chemistry.
+
+## Software
+
+### [Pinehold](https://github.com/nemesis720/pinehold-research)
+
+An offline survival game for desktop and Android. You scavenge, build a shelter before dark, and eventually run a town on its own power grid. I made it with AI assistants, and kept version 7.0.1 as it was so I can study how the design changed along the way.
+
+<a href="https://github.com/nemesis720/pinehold-research"><img width="100%" src="./screenshots/pinehold.webp" alt="Pinehold: a survivor beside a river in the woods on day one"></a>
+
+<br>
+
+### [PocketLab](https://github.com/nemesis720/PocketLab)
+
+Lets me walk away from my desk while an experiment runs. The notebook runs on a Windows PC (CPU, CUDA or DirectML), and I check plots and run cells from my phone. There's a [phone demo](https://github.com/nemesis720/PocketLab/blob/main/docs/phone-demo.mp4).
+
+<a href="https://github.com/nemesis720/PocketLab"><img width="100%" src="./screenshots/pocketlab.webp" alt="PocketLab: a notebook plotting a damped signal on a PC, and a phone showing its own notebook with the same kind of plot"></a>
+
+<br>
+
+### [PaperFin](https://github.com/nemesis720/paperfin)
+
+A notes app for Android that asks for no permissions and never goes online. There's no backup either, so uninstalling it deletes your notes. [Download 1.2.2](https://github.com/nemesis720/paperfin/releases/tag/1.2.2).
+
+<a href="https://github.com/nemesis720/paperfin"><img width="100%" src="./screenshots/paperfin.webp" alt="PaperFin: the empty notebook with its low-poly fish, a list of notes, and the editor"></a>
+
+<br>
+
+## Research
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./figures/fisher-dark.svg">
@@ -23,8 +51,6 @@ I'm a PhD student at Gauhati University, working on information geometry, optimi
 </picture>
 
 A toy version of what I work on. The line is SGD settling into a minimum. The solid ellipse measures distance there with the full Fisher matrix, and the dashed one keeps only its diagonal, which is the usual shortcut. The shortcut loses the tilt of the valley. ([Code for this figure](./figures/fisher.py))
-
-## Research
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./figures/research-map-dark.svg">
@@ -96,20 +122,6 @@ The idea on toy data (not the diabetes data): three simple models, then one that
 - **The MAD paper** (left). Two ways of measuring curvature around a trained network disagree by direction. I'm working out how to summarize that disagreement.
 - **Paraconsistent systems** (middle). How a reasoning system can hold two conflicting statements and still say something useful about everything else. Belnap's logic, drawn here, does it by letting a statement be both true and false.
 - **BADDIE GPT** (right). Whether a small language model stays in character over a long conversation once you round its weights to fewer bits.
-
-## Software
-
-<p>
-  <a href="https://github.com/nemesis720/pinehold-research"><img width="61%" src="./screenshots/pinehold.webp" alt="Pinehold: a survivor at a stone quarry in the woods on day one"></a>
-  <a href="https://github.com/nemesis720/PocketLab"><img width="16.7%" src="./screenshots/pocketlab.webp" alt="PocketLab on a phone: two notebook cells and a plot of a damped signal"></a>
-  <a href="https://github.com/nemesis720/paperfin"><img width="18.7%" src="./screenshots/paperfin.webp" alt="PaperFin on a phone: an empty notebook with a low-poly fish"></a>
-</p>
-
-**[Pinehold](https://github.com/nemesis720/pinehold-research)** is an offline survival game for desktop and Android. You scavenge, build a shelter before dark, and eventually run a town on its own power grid. I made it with AI assistants, and kept version 7.0.1 as it was so I can study how the design changed along the way.
-
-**[PocketLab](https://github.com/nemesis720/PocketLab)** lets me walk away from my desk while an experiment runs. The notebook runs on a Windows PC (CPU, CUDA or DirectML), and I check plots and run cells from my phone. There's a [phone demo](https://github.com/nemesis720/PocketLab/blob/main/docs/phone-demo.mp4).
-
-**[PaperFin](https://github.com/nemesis720/paperfin)** is a notes app for Android that asks for no permissions and never goes online. There's no backup either, so uninstalling it deletes your notes. [Download 1.2.2](https://github.com/nemesis720/paperfin/releases/tag/1.2.2).
 
 ## Experience
 

@@ -1,4 +1,4 @@
-"""Draws the figure at the top of the profile README.
+"""Draws the figure that opens the Research section of the README.
 
 A two-parameter quadratic loss whose Hessian equals its Fisher matrix G.
 Grey     level sets of the loss
@@ -53,13 +53,8 @@ def draw(ink, grid, full, diag):
     )
     x0, y0 = path[0] + [W / 2, H / 2]
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" fill="none" stroke-linejoin="round">
-<style>
-.walk{{stroke-dasharray:1;animation:walk 9s linear both}}
-@keyframes walk{{from{{stroke-dashoffset:1}}to{{stroke-dashoffset:0}}}}
-@media (prefers-reduced-motion:reduce){{.walk{{animation:none}}}}
-</style>
 <g stroke="{grid}">{contours}</g>
-<path class="walk" pathLength="1" d="{d(path)}" stroke="{ink}" stroke-width="1.1"/>
+<path d="{d(path)}" stroke="{ink}" stroke-width="1.1"/>
 <circle cx="{x0:.1f}" cy="{y0:.1f}" r="4" fill="{ink}"/>
 <path d="{d(level_set(G))}" stroke="{full}" stroke-width="3"/>
 <path d="{d(level_set(D))}" stroke="{diag}" stroke-width="3" stroke-dasharray="9 7"/>
