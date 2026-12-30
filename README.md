@@ -45,7 +45,7 @@ Lets me walk away from my desk while an experiment runs. The notebook runs on a 
 
 A notes app for Android that asks for no permissions and never goes online. There's no backup either, so uninstalling it deletes your notes. [Download 1.2.2](https://github.com/nemesis720/paperfin/releases/tag/1.2.2).
 
-<a href="https://github.com/nemesis720/paperfin"><img width="100%" src="./figures/paperfin.webp" alt="Pixel art for PaperFin: an origami fish floating across a pond under a full moon"></a>
+<a href="https://github.com/nemesis720/paperfin"><img width="100%" src="./figures/paperfin.webp" alt="Pixel art for PaperFin: a pond at night seen from above, with a cream and rust koi gliding past the moon's reflection between lily pads"></a>
 
 <details>
 <summary>Screenshots</summary>
