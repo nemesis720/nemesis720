@@ -10,11 +10,12 @@ rng = np.random.default_rng(21)
 POND = ["#10161a", "#141c23", "#1a252d", "#223038", "#2c3b41", "#3a4b50"]
 MOON, MOON2, SHINE, SHINE2, INK = "#e9dfc0", "#c9bf9f", "#8d8f80", "#56625f", "#10161a"
 PAPER = ["#f1e8d2", "#d9cfb6", "#b9b09a", "#96917f", "#726f64"]
-RUST = ["#bd8a5a", "#9f6846", "#7d4c39", "#5b382f"]
+KOI = ["#bdb49d", "#9c9583", "#7a776a", "#5a5a52", "#41443f"]
+RUST = ["#8e6144", "#734936", "#58382e", "#402b27"]
 PAD, PAD2, PAD3, RIM = "#24332d", "#2d3f35", "#1b2723", "#4a5b49"
 s = Scene(POND[0])
 MX, MY, R = 238, 55, 18                                    # the moon, lying on the water
-FX, FY, TURN = 118, 82, np.radians(-17)                     # the koi and its heading
+FX, FY, TURN = 122, 80, np.radians(-17)                     # the koi and its heading
 
 # Deep water, brighter around the moon, with slow bands of current
 for y in range(H):
@@ -45,15 +46,19 @@ for _ in range(42):                                        # slivers of light th
             s.dot(x - n / 2 + k, y, SHINE if r < R + 11 else SHINE2)
 
 
+SIZE, BLOCK = .86, 1                                       # the koi's size, and how many pixels wide its blocks are
+
+
 def at(u, v):
     """u runs from tail (-) to nose (+) along the koi, v across it. The body bends as it swims."""
-    t = (34 - u) / 74
-    v = v + 7.5 * t * np.sin(t * 4.1 - .5)
+    t = max(0, (36 - u) / 72)
+    v = (v + 11 * t ** 2.4 - 2.5 * np.sin(np.pi * min(t, 1))) * SIZE   # one long, easy bend
+    u = u * SIZE
     return FX + u * np.cos(TURN) - v * np.sin(TURN), FY + u * np.sin(TURN) + v * np.cos(TURN)
 
 
 # Rings: a few arcs opening out behind it
-for i, r in enumerate((44, 62, 83, 107)):
+for i, r in enumerate((34, 50, 70, 94)):
     for a in np.linspace(0, 2 * np.pi, 1100):
         x, y = FX + 12 + r * 1.12 * np.cos(a), FY - 4 + r * .92 * np.sin(a)
         if np.hypot(x - MX, y - MY) > R + 7 and np.sin(a * 2.5 + i * 1.7) > -.1 and dither(round(x), round(y), (.8, .6, .42, .28)[i]):
@@ -61,15 +66,15 @@ for i, r in enumerate((44, 62, 83, 107)):
 
 # The koi. Every layer is a map from pixel to colour, so it can cast a shadow first
 def girth(u):
-    """Half the body's width at u: blunt nose, broad shoulders, narrow tail."""
+    """Half the body's width at u: rounded nose, widest a third of the way back, then a long taper."""
     t = (36 - u) / 72
     if not 0 <= t <= 1:
         return 0
-    return 11.2 * np.sqrt(1 - (1 - t / .3) ** 2) ** .8 if t < .3 else 11.2 * (1 - .84 * ((t - .3) / .7) ** 1.25)
+    return 7.6 * (1 - (1 - t / .33) ** 2) ** .46 if t < .33 else 7.6 * (1 - .74 * ((t - .33) / .67) ** 1.5)
 
 
-def fan(root, tip0, tip1, bulge, side, n=26):
-    """A fin: rays spread from a short root to a curved edge, thin enough to see the water through."""
+def fan(root, tip0, tip1, bulge, side):
+    """A fin: spreads from a short root to a curved edge, darker toward the tip."""
     out = {}
     for i in np.linspace(0, 1, 90):
         tip = [tip0[k] + (tip1[k] - tip0[k]) * i for k in (0, 1)]
@@ -79,17 +84,15 @@ def fan(root, tip0, tip1, bulge, side, n=26):
         for q in np.linspace(0, 1, 60):
             x, y = at(root[0] + (tip[0] - root[0]) * q, root[1] + (tip[1] - root[1]) * q)
             x, y = round(x), round(y)
-            ray = (i * n) % 4 < 1.3
-            if q < .5 or ray or dither(x, y, 1.15 - q * .75):
-                out[x, y] = PAPER[min(4, side + (1 if ray else 0) + (q > .72))]
+            out[x, y] = KOI[min(4, side + (q > .45) + (q > .8))]
     return out
 
 
-PATCH = [(25, 1, 9, 6.5), (6, -5, 11, 7), (8, 5, 6, 4), (-13, 3, 9, 6), (-28, -1, 5, 5)]   # u, v, length, width
+PATCH = [(13.5, -1, 4, 6), (0, 3, 6, 4.5), (-6, -4.5, 5, 3), (-17, 0, 9, 4.2), (-30, 1, 3, 4)]   # u, v, length, width
 layers = [
-    fan((-34, -1), (-60, -17), (-52, -3), 3, 1), fan((-34, 1), (-52, 1), (-62, 13), 3, 2),   # tail
-    fan((13, -9), (2, -28), (-7, -14), 4, 1), fan((13, 9), (2, 28), (-7, 14), 4, 2),        # side fins
-    fan((-9, -7), (-17, -15), (-21, -8), 2, 1, 14), fan((-9, 7), (-17, 15), (-21, 8), 2, 3, 14),
+    fan((-33, 0), (-56, -5), (-51, 5), 2, 1),                                          # one closed tail
+    fan((14, -5.5), (6, -17), (1, -12.5), 1.5, 1), fan((14, 5.5), (6, 16.5), (1, 12), 1.5, 2),   # small side fins, swept back
+    fan((-9, 5), (-14, 8.5), (-16, 6), .5, 2),                                           # a hint of a belly fin
 ]
 body = {}
 for u in np.arange(-37, 36.5, .3):
@@ -98,31 +101,31 @@ for u in np.arange(-37, 36.5, .3):
         x, y = at(u, v)
         x, y = round(x), round(y)
         rim = abs(v) / max(g, .1)
-        shade = 1.15 + 1.7 * (v / 11.2) + 1.1 * rim ** 4     # lit from the moon's side, rounding off at the edges
+        shade = 1.15 + 1.5 * (v / 7.6) + 1.1 * rim ** 4     # lit from the moon's side, rounding off at the edges
         wob = 1.6 * np.sin(u * .9 + v) + 1.2 * np.sin(v * 1.3 - u * .4)
         red = any(np.hypot((u - a) / l, (v - b) / w) < 1 + wob / 14 for a, b, l, w in PATCH)
-        scale = -32 < u < 17 and (x + 2 * (y % 2)) % 4 == 0 and y % 2 == 0 and rim < .86
-        ramp = RUST if red else PAPER
-        k = shade - (.55 if red else 0) + scale * .9
-        k = int(k) + dither(x, y, k % 1)
+        ramp = RUST if red else KOI
+        k = int(shade + (.1 if red else .35))
+        if -24 < u < 4 and abs(v + .4) < .8:                # the back fin, folded into a line
+            k += 1
         body[x, y] = ramp[max(0, min(len(ramp) - 1, k))]
 layers.append(body)
-back = {}
-for u in np.arange(-16, 10, .3):                           # the fin along its back, folded flat
-    for v in np.arange(-1.3 * np.sin(np.pi * (u + 16) / 26), 1.3 * np.sin(np.pi * (u + 16) / 26) + .1, .3):
-        x, y = at(u, v + .5)
-        back[round(x), round(y)] = PAPER[0] if v < 0 else PAPER[3]
-layers.append(back)
+koi = {}
 for layer in layers:
-    for x, y in layer:
-        if dither(x - 7, y + 12, .86):
-            s.dot(x - 7, y + 12, INK)
-for layer in layers:
-    for (x, y), c in layer.items():
-        s.dot(x, y, c)
-for v in (-6.2, 6.2):                                      # eyes and barbels
-    x, y = at(29, v); s.dot(round(x), round(y), INK); s.dot(round(x) - 1, round(y), INK)
-    x, y = at(35, v * .5); q = at(39, v * 1.05); s.line(round(x), round(y), round(q[0]), round(q[1]), c=PAPER[2])
+    koi.update(layer)
+blocks = {}
+for (x, y), c in koi.items():
+    blocks.setdefault((x // BLOCK, y // BLOCK), []).append(c)
+blocks = {q: max(set(c), key=c.count) for q, c in blocks.items() if len(c) >= BLOCK * BLOCK / 2}
+for v in (-4.2, 4.4):                                      # small eyes at the sides of the head
+    x, y = at(27.5, v); blocks[round(x) // BLOCK, round(y) // BLOCK] = INK
+for u, v in ((32.5, -1.3), (32.5, 1.5)):                    # nostrils
+    x, y = at(u, v); blocks[round(x) // BLOCK, round(y) // BLOCK] = KOI[2]
+for dx, dy, shade in ((-6, 10, True), (0, 0, False)):      # shadow first, then the koi
+    for (i, j), c in blocks.items():
+        for x in range(i * BLOCK, i * BLOCK + BLOCK):
+            for y in range(j * BLOCK, j * BLOCK + BLOCK):
+                s.dot(x + dx, y + dy, INK if shade else c)
 
 # Lily pads, round because we are above them
 def pad(x, y, r, cut):
