@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./figures/grassland-still.webp">
+  <img width="100%" src="./figures/grassland.webp" alt="Long grass bending in waves under a storm. The field runs to the horizon in every direction, with rain, low fog and one distant lightning strike.">
+</picture>
+
 I'm a PhD student at Gauhati University, working on information geometry, optimization and deep learning theory. I started out in chemistry.
 
 <picture>

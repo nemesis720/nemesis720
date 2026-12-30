@@ -1,0 +1,203 @@
+<!doctype html>
+<!-- An endless field in a storm. grassland.py steps through frame(t), t in [0,1), and saves the loop. -->
+<canvas id="out"></canvas>
+<script>
+const W = 1680, H = 640, HOR = 268, F = 640          // drawn at 2x; HOR is the horizon, F the focal length
+const DZ = 0.16, PERIOD = 36, FAR = 70, EYE = 1.55   // the camera moves PERIOD rows per loop, then the field repeats
+const TAU = Math.PI * 2
+const out = document.getElementById('out'); out.width = W; out.height = H
+const g = out.getContext('2d')
+
+// Sky: a cloud ceiling seen in perspective
+const sky = document.createElement('canvas'); sky.width = W; sky.height = H
+const gl = sky.getContext('webgl', {preserveDrawingBuffer: true})
+const FS = `precision highp float; uniform float t, flash; uniform vec2 at;
+float h(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
+float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);
+ return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
+float fbm(vec2 p){float a=.5,s=0.;for(int i=0;i<6;i++){s+=a*n(p);p=mat2(1.6,1.2,-1.2,1.6)*p;a*=.5;}return s;}
+float cloud(vec2 p,float k){vec2 q=p-vec2(1.5,-.9)*k;
+ vec2 w=vec2(fbm(q+3.1),fbm(q+vec2(7.7,1.3)));return fbm(q+1.9*w);}
+void main(){
+ vec2 px=vec2(gl_FragCoord.x-${W / 2}.,gl_FragCoord.y-${H - HOR}.)/${F}.;
+ float up=max(px.y,0.);
+ vec2 p=vec2(px.x,1.)/(up+.075)*.34;
+ float a=cloud(p,t),b=cloud(p,t-1.),v=1.-t;            // crossfade so the last frame meets the first
+ float c=.5+(mix(a,b,t)-.5)/sqrt(t*t+v*v);
+ c=smoothstep(.27,.74,c);
+ vec3 dark=vec3(.085,.105,.115),mid=vec3(.33,.375,.375),pale=vec3(.70,.735,.66);
+ vec3 col=mix(dark,mid,c);
+ col=mix(col,pale,exp(-up*11.)*.88);                    // the strip of light under the storm
+ col*=mix(.72,1.,smoothstep(.45,.0,up));
+ float d=length((px-at)*vec2(1.,1.7));
+ col+=flash*vec3(.62,.68,.78)*(exp(-d*4.5)*(.35+c)+.07);
+ gl_FragColor=vec4(col,1.);}`
+function program(c, frag) {
+  const pr = c.createProgram()
+  for (const [type, src] of [[c.VERTEX_SHADER, 'attribute vec2 p;void main(){gl_Position=vec4(p,0,1);}'], [c.FRAGMENT_SHADER, frag]]) {
+    const s = c.createShader(type); c.shaderSource(s, src); c.compileShader(s)
+    if (!c.getShaderParameter(s, c.COMPILE_STATUS)) throw Error(c.getShaderInfoLog(s))
+    c.attachShader(pr, s)
+  }
+  c.bindAttribLocation(pr, 0, 'p'); c.linkProgram(pr); c.useProgram(pr)
+  c.bindBuffer(c.ARRAY_BUFFER, c.createBuffer())
+  c.bufferData(c.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), c.STATIC_DRAW)
+  c.enableVertexAttribArray(0); c.vertexAttribPointer(0, 2, c.FLOAT, false, 0, 0)
+  c.viewport(0, 0, c.canvas.width, c.canvas.height)
+  return (values) => {
+    for (const [k, v] of Object.entries(values)) { const u = c.getUniformLocation(pr, k); Array.isArray(v) ? c.uniform2f(u, ...v) : c.uniform1f(u, v) }
+    c.clearColor(0, 0, 0, 0); c.clear(c.COLOR_BUFFER_BIT); c.drawArrays(c.TRIANGLES, 0, 3)
+  }
+}
+const drawSky = program(gl, FS)
+
+// Fog: march each ray through one slice of depth, adding up a drifting 3D noise that hugs the ground
+const mist = document.createElement('canvas'); mist.width = W / 4; mist.height = H / 4
+const fl = mist.getContext('webgl', {preserveDrawingBuffer: true, premultipliedAlpha: true, alpha: true})
+const FOGFS = `precision highp float; uniform float t, flash, z0, z1; uniform vec2 at;
+float h(vec3 p){p=fract(p*vec3(.1031,.1030,.0973));p+=dot(p,p.yxz+33.33);return fract((p.x+p.y)*p.z);}
+float n(vec3 p,float per){vec3 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);float a=mod(i.x,per),b=mod(i.x+1.,per);
+ return mix(mix(mix(h(vec3(a,i.y,i.z)),h(vec3(b,i.y,i.z)),f.x),mix(h(vec3(a,i.y+1.,i.z)),h(vec3(b,i.y+1.,i.z)),f.x),f.y),
+            mix(mix(h(vec3(a,i.y,i.z+1.)),h(vec3(b,i.y,i.z+1.)),f.x),mix(h(vec3(a,i.y+1.,i.z+1.)),h(vec3(b,i.y+1.,i.z+1.)),f.x),f.y),f.z);}
+void main(){
+ vec2 px=vec2(gl_FragCoord.x*4.-${W / 2}.,gl_FragCoord.y*4.-${H - HOR}.)/${F}.;
+ float light=0.,trans=1.;vec3 sum=vec3(0.);const int N=14;
+ float dz=(z1-z0)/float(N),jit=h(vec3(gl_FragCoord.xy,3.));
+ for(int i=0;i<N;i++){
+  float z=z0+(float(i)+jit)*dz;vec3 p=vec3(px.x*z,${EYE}+px.y*z,z);
+  if(p.y<0.)break;
+  // Periodic scroll: x lattice repeats every PX cells and moves PX cells per loop
+  float a=n(vec3(p.x*.16-2.*t+p.z*.05,p.y*.6,p.z*.2+9.),2.);
+  float b=n(vec3(p.x*.37+3.*t-p.z*.11,p.y*1.1+4.,p.z*.42),3.);
+  float c=n(vec3(p.x*.9-5.*t,p.y*2.1,p.z*.9+2.),5.);
+  float d=smoothstep(.42,.78,a*.55+b*.3+c*.2);
+  d*=exp(-p.y*.62)*.34+.005;
+  float alpha=1.-exp(-d*dz);
+  float hit=length((px-at)*vec2(1.,1.4));
+  vec3 lit=mix(vec3(.38,.42,.40),vec3(.70,.745,.68),smoothstep(3.,45.,z))*(.8+.35*a)
+          +flash*vec3(.6,.66,.78)*exp(-hit*2.2)*smoothstep(4.,40.,z);
+  sum+=trans*alpha*lit;trans*=1.-alpha;}
+ gl_FragColor=vec4(sum,1.-trans);}`
+const drawMist = program(fl, FOGFS)
+const SLICES = [45, 26, 15, 8.5, 4.6, 2.2, 1]      // fog is laid between the grass at these depths
+
+// Repeatable randomness
+const hash = (a, b, c) => { let x = Math.imul(a + 7919, 374761393) ^ Math.imul(b + 104729, 668265263) ^ Math.imul(c + 13, 2147483647)
+  x = Math.imul(x ^ x >>> 13, 1274126177); x ^= x >>> 16; return (x >>> 0) / 4294967296 }
+const mix = (a, b, k) => a + (b - a) * k, clamp = x => Math.max(0, Math.min(1, x))
+const smooth = (a, b, x) => { x = clamp((x - a) / (b - a)); return x * x * (3 - 2 * x) }
+
+// Wind: four layers of gradient noise, each blowing its own way. A layer repeats after `n` cells along
+// its direction and moves exactly that far per loop, so the loop has no seam.
+const G2 = Array.from({length: 256}, (_, i) => [Math.cos(i * 2.399963), Math.sin(i * 2.399963)])
+function noise(u, v, n, seed) {
+  const i = Math.floor(u), j = Math.floor(v), a = u - i, b = v - j
+  const corner = (di, dj) => { const q = G2[hash(((i + di) % n + n) % n, j + dj, seed) * 256 | 0]; return q[0] * (a - di) + q[1] * (b - dj) }
+  const e = a * a * a * (a * (a * 6 - 15) + 10), f = b * b * b * (b * (b * 6 - 15) + 10)
+  return mix(mix(corner(0, 0), corner(1, 0), e), mix(corner(0, 1), corner(1, 1), e), f)
+}
+const WIND = [ // heading, cells per metre along and across it, cells travelled per loop, strength
+  {dir: -.35, along: .16, across: .07, n: 3, amp: 1.05},   // broad fronts
+  {dir: .55, along: .34, across: .2, n: 5, amp: .62},      // gusts crossing them
+  {dir: -1.15, along: .75, across: .5, n: 7, amp: .34},    // smaller eddies
+  {dir: .1, along: 1.9, across: 1.5, n: 15, amp: .17},     // ripples
+].map(l => ({...l, c: Math.cos(l.dir), s: Math.sin(l.dir)}))
+function gust(x, z, t) {
+  let w = .43
+  WIND.forEach((l, k) => { w += l.amp * noise((x * l.c + z * l.s) * l.along - l.n * t, (z * l.c - x * l.s) * l.across, l.n, 31 + k) })
+  return w < 0 ? 0 : w / Math.pow(1 + Math.pow(w, 6), 1 / 6)      // eases off instead of clipping
+}
+const FOG = [150, 160, 143]
+
+function grass(t, flash, at) {
+  let slice = 0
+  const base = g.createLinearGradient(0, HOR, 0, H)
+  base.addColorStop(0, 'rgb(140,150,130)'); base.addColorStop(.08, 'rgb(84,97,72)'); base.addColorStop(.4, 'rgb(66,76,52)'); base.addColorStop(1, 'rgb(48,57,38)')
+  g.fillStyle = base; g.fillRect(0, HOR, W, H)
+  const moved = t * PERIOD, last = Math.floor(FAR / DZ)
+  for (let i = last; i > 1; i--) {
+    const z = (i - moved % 1) * DZ
+    while (slice < SLICES.length && z < SLICES[slice]) {
+      drawMist({t, flash, at, z0: SLICES[slice], z1: slice ? SLICES[slice - 1] : FAR}); g.globalAlpha = 1
+      g.imageSmoothingQuality = 'high'; g.drawImage(mist, 0, 0, W, H); slice++
+    }
+    if (z < .35) continue
+    const row = ((i + Math.floor(moved)) % PERIOD + PERIOD) % PERIOD
+    const s = F / z, half = W / 2 / s + 1.2, gap = .06
+    const keep = Math.min(1, 5.5 / z), fog = 1 - Math.exp(-z * .026)
+    const near = smooth(.4, 1.1, z)
+    for (let j = Math.floor(-half / gap); j <= half / gap; j++) {
+      const rank = hash(row, j, 1), size = clamp((keep - rank) / (.25 * keep) )
+      if (size <= 0) continue
+      const x = (j + hash(row, j, 2)) * gap, wind = gust(x, z, t)
+      const r = hash(row, j, 3), tall = hash(row, j, 4) > .985
+      let h = (.72 + .5 * r + (tall ? .38 : 0)) * mix(.75, 1, size)
+      const flutter = .05 * Math.sin(TAU * (9 + Math.floor(r * 4)) * t + r * 40) * wind
+      const lean = (.12 + 0.86 * wind + .25 * (hash(row, j, 5) - .5) + flutter) * h
+      const drop = h * (1 - .27 * wind * wind)
+      const X = W / 2 + x * s, Y = HOR + EYE * s, tx = X + lean * s, ty = HOR + (EYE - drop) * s
+      if (ty > H + 4 || tx < -60 && X < -60 || X > W + 60 && tx > W + 60) continue
+      const mx = X + lean * s * .22, my = HOR + (EYE - drop * .72) * s
+      const w = Math.max(.75, (.0085 + .006 * hash(row, j, 6)) * s / Math.sqrt(keep))
+      // Bent blades show their pale side, so gusts read as light moving over the field
+      const lit = .16 + .24 * hash(row, j, 7) + .78 * wind * wind + flash * .25
+      let R = mix(33, 158, lit), G = mix(45, 164, lit), B = mix(29, 112, lit)
+      if (tall) { R += 26; G += 14; B += 2 }
+      R = mix(R, FOG[0], fog); G = mix(G, FOG[1], fog); B = mix(B, FOG[2], fog)
+      const shade = mix(.5, 1, smooth(.5, 4, z))
+      g.globalAlpha = near
+      const rgb = k => `rgb(${R * k | 0},${G * k | 0},${B * k | 0})`
+      if (z < 9) {                                       // darker toward the root
+        const q = g.createLinearGradient(X, Math.min(Y, ty + 1.2 * s), tx, ty)
+        q.addColorStop(0, rgb(shade * .5)); q.addColorStop(.45, rgb(shade * .8)); q.addColorStop(1, rgb(shade * 1.08)); g.fillStyle = q
+      } else g.fillStyle = rgb(shade)
+      g.beginPath(); g.moveTo(X - w, Math.min(Y, H + 40)); g.quadraticCurveTo(mx - w * .8, my, tx, ty)
+      g.quadraticCurveTo(mx + w * .8, my, X + w, Math.min(Y, H + 40)); g.fill()
+      if (tall && z < 14) {                              // seed heads
+        g.beginPath(); g.ellipse(mix(mx, tx, .86), mix(my, ty, .86), .009 * s, .055 * s, Math.atan2(tx - mx, my - ty), 0, TAU); g.fill()
+      }
+    }
+  }
+  g.globalAlpha = 1
+}
+
+function rain(t) {
+  g.lineCap = 'round'
+  for (let k = 0; k < 420; k++) {
+    const d = hash(k, 1, 9), n = 9 + Math.floor(d * 7)
+    const f = (hash(k, 2, 9) + n * t) % 1, len = mix(16, 62, d)
+    const y = f * (H + 160) - 80, x = hash(k, 3, 9) * (W + 400) - 300 + y * .3
+    g.strokeStyle = `rgba(205,215,212,${mix(.05, .2, d)})`; g.lineWidth = mix(1, 2, d)
+    g.beginPath(); g.moveTo(x, y); g.lineTo(x - len * .3, y - len); g.stroke()
+  }
+}
+
+function bolt(alpha, bx) {
+  if (alpha <= 0) return
+  const draw = (x, y, end, w, seed, depth) => {
+    g.beginPath(); g.moveTo(x, y); let k = 0
+    while (y < end) {
+      x += (hash(seed, k, 21) - .5) * 26; y += 7 + 9 * hash(seed, k, 22); g.lineTo(x, Math.min(y, end)); k++
+      if (depth && hash(seed, k, 23) > .86) { g.stroke(); draw(x, y, y + 30 + 50 * hash(seed, k, 24), w * .5, seed + k, 0); g.lineWidth = w; g.beginPath(); g.moveTo(x, y) }
+    }
+    g.lineWidth = w; g.stroke()
+  }
+  g.save(); g.strokeStyle = `rgba(232,238,250,${alpha})`; g.shadowColor = 'rgba(190,205,240,.9)'; g.shadowBlur = 16
+  g.lineWidth = 2.4; draw(bx, 60, HOR + 1, 2.4, 77, 1); g.restore()
+}
+
+function frame(t) {
+  // One soft strike and one far glow per loop, spaced out so nothing strobes
+  const pulse = (t0, fall) => { const d = (t - t0 + 1) % 1; return d < .3 ? smooth(0, .012, d) * Math.exp(-d * fall) : 0 }
+  const strike = pulse(.36, 26), glow = pulse(.8, 20) * .5
+  const flash = strike + glow, left = strike > glow
+  const at = left ? [-.52, .2] : [.78, .13]
+  drawSky({t, flash, at})
+  g.drawImage(sky, 0, 0)
+  bolt(clamp(strike * 1.4 - .35), W / 2 - .52 * F)
+  grass(t, flash, at); rain(t)
+  const v = g.createRadialGradient(W / 2, HOR, H * .5, W / 2, HOR, W * .62)
+  v.addColorStop(0, 'rgba(6,10,10,0)'); v.addColorStop(1, 'rgba(6,10,10,.55)')
+  g.fillStyle = v; g.fillRect(0, 0, W, H)
+}
+</script>
