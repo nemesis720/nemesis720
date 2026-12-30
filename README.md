@@ -1,187 +1,78 @@
-<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nemesis720/nemesis720/main/portfolio/intro-mobile.svg"><img width="100%" src="./portfolio/intro.svg" alt="Md Sakir Ahmed · PhD researcher at Gauhati University · Machine learning · Computer vision · NLP"></picture>
+I'm a PhD student at Gauhati University, working on information geometry, optimization and deep learning theory. I started out in chemistry.
 
-<p align="center"><a href="https://www.linkedin.com/in/md-sakir-ahmed-17a334237/">LinkedIn ↗</a> &nbsp; · &nbsp; <a href="#software">Software</a> &nbsp; · &nbsp; <a href="#papers">Papers</a> &nbsp; · &nbsp; <a href="#ongoing">Ongoing projects</a> &nbsp; · &nbsp; <a href="#background">Background</a> &nbsp; · &nbsp; <a href="./Certifications/">Certifications</a></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./figures/fisher-dark.svg">
+  <img width="100%" src="./figures/fisher-light.svg" alt="An SGD path drifts down a narrow tilted valley and settles near the minimum. A solid ellipse follows the tilt of the valley. A dashed ellipse is shorter and has no tilt.">
+</picture>
 
-I started in chemistry and now study how neural networks learn. I build tools to follow experiments away from my desk and use game development to explore how people and AI work together.
+A toy version of what I work on. The line is SGD settling into a minimum. The solid ellipse measures distance there with the full Fisher matrix, and the dashed one keeps only its diagonal, which is the usual shortcut. The shortcut loses the tilt of the valley. ([Code for this figure](./figures/fisher.py))
+
+[LinkedIn](https://www.linkedin.com/in/md-sakir-ahmed-17a334237/), [ORCID](https://orcid.org/0009-0009-7481-0835)
+
+<a name="papers"></a>
+
+## Papers
+
+**[Fisher-Geometric Sharpness, Local SGD Fluctuations, and the Effect of Fisher Diagonalization](https://arxiv.org/abs/2612.43314)**<br>
+Md Sakir Ahmed, Kumaresh Sarmah. arXiv preprint, December 2026.
+
+How much does the diagonal shortcut change a curvature measurement? At three CIFAR-10 checkpoints, eigenvalues measured with the full Fisher matrix were off from 1 by 0.0139 on average. With the diagonal, they were off by 161.93. The size of that gap depends heavily on where you look: more than 11,000 times in one subspace, about 3 to 4 times in a random one.
+
+**[Fisher-Geometric Sharpness and the Implicit Bias of SGD toward Flat Minima](https://arxiv.org/abs/2606.20469)**<br>
+Md Sakir Ahmed, Kumaresh Sarmah, Hemen Dutta. arXiv preprint, June 2026.
+
+Our first attempt at this question. The December paper revises and replaces its main claim, so read that one first.
+
+**[Advancements in SQL Query Generation Schemes in the Field of Natural Language Processing: A Comprehensive Overview](https://doi.org/10.1007/978-981-96-7742-9_6)**<br>
+Md Sakir Ahmed, Abhishek Khajuria, Manas Jyoti Gogoi, Palash Jyoti Goswami, Penugonda Gowri Shankar, Pranjal Barman, Debajit Sarma. ICDEC 2024, Springer, 2026.
+
+A review of methods that turn plain-language questions into SQL, from Seq2SQL to transformers.
+
+**[A Comprehensive Investigation on the Performance of Traditional Machine Learning in Comparison to Deep Learning for Early Cardiovascular Disease Diagnosis](https://doi.org/10.1007/978-981-97-3601-0_4)**<br>
+Md. Sakir Ahmed, Gypsy Nandi, Abhijit Bora. NICEDT 2024, Springer.
+
+On a small dataset, Gaussian naive Bayes (88.2% accuracy) slightly beat the best neural network (87.2%).
+
+**[A Comprehensive Approach for Using Hybrid Ensemble Methods for Diabetes Detection](https://doi.org/10.4018/979-8-3693-2260-4.ch001)**<br>
+Md Sakir Ahmed, Abhijit Bora. Book chapter, IGI Global, 2024.
+
+Compares single classifiers with a stacked model that learns how to combine them.
+
+<a name="ongoing"></a>
+
+### In progress
+
+- **The MAD paper.** Two ways of measuring curvature around a trained network disagree by direction. I'm working out how to summarize that disagreement.
+- **Paraconsistent systems.** How a reasoning system can hold two conflicting statements and still say something useful about everything else.
+- **BADDIE GPT.** Whether a small language model stays in character over a long conversation once you cut its numerical precision.
 
 <a name="software"></a>
 
 ## Software
 
-<img align="left" width="35%" src="./portfolio/pinehold-art.svg" alt="">
+<p>
+  <a href="https://github.com/nemesis720/pinehold-research"><img width="61%" src="./screenshots/pinehold.webp" alt="Pinehold: a survivor at a stone quarry in the woods on day one"></a>
+  <a href="https://github.com/nemesis720/PocketLab"><img width="16.7%" src="./screenshots/pocketlab.webp" alt="PocketLab on a phone: two notebook cells and a plot of a damped signal"></a>
+  <a href="https://github.com/nemesis720/paperfin"><img width="18.7%" src="./screenshots/paperfin.webp" alt="PaperFin on a phone: an empty notebook with a low-poly fish"></a>
+</p>
 
-**Pinehold**
+**[Pinehold](https://github.com/nemesis720/pinehold-research)** is an offline survival game for desktop and Android. You scavenge, build a shelter before dark, and eventually run a town on its own power grid. I made it with AI assistants, and kept version 7.0.1 as it was so I can study how the design changed along the way.
 
-In this offline survival game, you choose a campsite, scavenge supplies and build a shelter before nightfall. As your settlement grows, you connect solar plants, workshops and defenses to a shared power grid. I preserved version 7.0.1 to study how my design decisions evolved while working with AI assistants.
+**[PocketLab](https://github.com/nemesis720/PocketLab)** lets me walk away from my desk while an experiment runs. The notebook runs on a Windows PC (CPU, CUDA or DirectML), and I check plots and run cells from my phone. There's a [phone demo](https://github.com/nemesis720/PocketLab/blob/main/docs/phone-demo.mp4).
 
-[Play on desktop or Android](https://github.com/nemesis720/pinehold-research#play) · [Source code](https://github.com/nemesis720/pinehold-research)
-
-<br clear="both">
-
-<img align="left" width="35%" src="./portfolio/pocketlab-art.svg" alt="">
-
-**PocketLab**
-
-I built PocketLab so I could leave my desk while an experiment was running. Start a Python notebook on Windows, pair your Android phone by QR code and check plots or run the next cell in the same session. The PC handles the computation using its CPU, NVIDIA CUDA or AMD DirectML.
-
-[Set up PocketLab](https://github.com/nemesis720/PocketLab#first-run) · [Watch the phone demo](https://github.com/nemesis720/PocketLab/blob/main/docs/phone-demo.mp4)
-
-<br clear="both">
-
-<img align="left" width="35%" src="./portfolio/paperfin-art.svg" alt="">
-
-**PaperFin**
-
-PaperFin is an offline notebook for Android. You can pin frequently used notes, create checklists and choose a theme and accent color. It requests no Android permissions and stores everything on your device. Version 1.2.2 has no cloud sync or backup, so uninstalling it removes your notes.
-
-[Get PaperFin 1.2.2](https://github.com/nemesis720/paperfin/releases/tag/1.2.2) · [Source code](https://github.com/nemesis720/paperfin)
-
-<br clear="both">
-
-<a name="papers"></a>
-
-## Published work
-
-<img align="right" width="26%" src="./portfolio/sql-art.svg" alt="">
-
-**Advancements in SQL Query Generation Schemes in the Field of Natural Language Processing: A Comprehensive Overview**
-
-A request such as “Which customers placed the most orders?” leaves the database tables and joins unstated. This review examines how natural language processing methods translate such questions into SQL.
-
-[Springer · 2026 · Presented at ICDEC 2024 ↗](https://doi.org/10.1007/978-981-96-7742-9_6)
-
-<br clear="both">
-
-<img align="right" width="26%" src="./portfolio/heart-art.svg" alt="">
-
-**A Comprehensive Investigation on the Performance of Traditional Machine Learning in Comparison to Deep Learning for Early Cardiovascular Disease Diagnosis**
-
-This study compares traditional machine learning and deep learning for early cardiovascular disease detection. It examines how the choice of model affects the ability to distinguish cases from non-cases.
-
-[Springer · NICEDT 2024 ↗](https://doi.org/10.1007/978-981-97-3601-0_4)
-
-<br clear="both">
-
-<img align="right" width="26%" src="./portfolio/diabetes-art.svg" alt="">
-
-**A Comprehensive Approach for Using Hybrid Ensemble Methods for Diabetes Detection**
-
-This chapter examines whether combining the predictions of several classifiers can improve diabetes detection. It explores stacking, where a second model learns how to use the predictions of the individual classifiers.
-
-[IGI Global · Book chapter · 2024 ↗](https://doi.org/10.4018/979-8-3693-2260-4.ch001)
-
-<br clear="both">
-
-<a name="preprints"></a>
-
-## Preprints
-
-<img align="right" width="26%" src="./portfolio/fisher-art.svg" alt="">
-
-**Fisher-Geometric Sharpness, Local SGD Fluctuations, and the Effect of Fisher Diagonalization**
-
-I compare sharpness measurements made with the full Fisher matrix and its diagonal approximation at trained checkpoints. The study also examines how these measurements relate to local fluctuations in stochastic gradient descent.
-
-[arXiv · December 2026 ↗](https://arxiv.org/abs/2612.43314)
-
-<br clear="both">
-
-<img align="right" width="26%" src="./portfolio/sgd-art.svg" alt="">
-
-**Fisher-Geometric Sharpness and the Implicit Bias of SGD toward Flat Minima**
-
-This earlier study asks whether stochastic gradient descent favors minima that appear flat when measured using Fisher geometry. The December preprint revises the main claim and narrows the analysis to local behavior near trained checkpoints.
-
-[arXiv · June 2026 · Earlier study ↗](https://arxiv.org/abs/2606.20469)
-
-<br clear="both">
-
-<a name="ongoing"></a>
-
-## Ongoing projects
-
-<img align="left" width="23%" src="./portfolio/logic-art.svg" alt="">
-
-**Paraconsistent systems**
-
-What should a reasoning system do when two sources disagree? I’m exploring how it can retain conflicting statements and still draw useful conclusions about unrelated questions.
-
-<br clear="both">
-
-<img align="left" width="23%" src="./portfolio/mad-art.svg" alt="">
-
-**The MAD paper**
-
-I’m comparing two ways of measuring curvature around a trained neural network. The current question is how to summarize the differences between the measurements across directions.
-
-<br clear="both">
-
-<img align="left" width="23%" src="./portfolio/baddie-art.svg" alt="">
-
-**BADDIE GPT · Coming soon**
-
-Can a smaller language model stay in character through a long conversation? I’m testing how reducing numerical precision affects personality, repetition and consistency, alongside memory use and response speed.
-
-<br clear="both">
+**[PaperFin](https://github.com/nemesis720/paperfin)** is a notes app for Android that asks for no permissions and never goes online. There's no backup either, so uninstalling it deletes your notes. [Download 1.2.2](https://github.com/nemesis720/paperfin/releases/tag/1.2.2).
 
 <a name="background"></a>
 
-## Experience
+## Background
 
-**Research Assistant · Gauhati University**  
-Dec 2024 – Dec 2025
+<table>
+<tr><td>2025 to now</td><td><b>PhD, Electronics and Communication Technology</b>, Gauhati University</td></tr>
+<tr><td>Dec 2024 to Dec 2025</td><td><b>Research Assistant</b>, Gauhati University. Lung disease classification from X-rays, image segmentation, app development</td></tr>
+<tr><td>Jan to Nov 2024</td><td><b>Research Intern, AI/NLP</b>, TIH, IIT Guwahati. Fine-tuning LLMs with LoRA and QLoRA, evaluation and deployment, predictive analysis of equipment and armaments</td></tr>
+<tr><td>Jan to Jun 2024</td><td><b>Web Development Intern</b>, Cognitel. Web apps, plus chatbots and text-to-speech with IBM Watson</td></tr>
+<tr><td>2022 to 2024</td><td><b>Master of Computer Applications</b>, Assam Don Bosco University. CGPA 7.69</td></tr>
+<tr><td>2019 to 2022</td><td><b>BSc Chemistry (Honours)</b>, Pragjyotish College. CGPA 7.9</td></tr>
+</table>
 
-- Computer vision
-- Lung disease classification using X-ray images
-- App development
-- Image segmentation and augmentation
-
-**Research Intern (AI/NLP Development) · TIH, IIT Guwahati**  
-Jan 2024 – Nov 2024
-
-- Predictive analysis of equipment and armaments
-- Deployment of large language models in real-world applications
-- Evaluation of LLMs after fine-tuning with LoRA and QLoRA
-- Prompt engineering, prompt formatting and few-shot learning
-
-**Web Development Intern · Cognitel**  
-Jan 2024 – Jun 2024
-
-- Training in front-end and back-end technologies
-- Development of web applications
-- Chatbots and text-to-speech applications using IBM Watson
-
-
-
-<a name="education"></a>
-
-## Education
-
-- **PhD in Electronics and Communication Technology**  
-  Gauhati University · 2025 – Present
-- **Master of Computer Applications**  
-  Assam Don Bosco University · Jun 2022 – Jul 2024 · CGPA 7.69
-- **BSc Chemistry (Honours)**  
-  Pragjyotish College · Jul 2019 – Jun 2022 · CGPA 7.9
-
-<details>
-<summary>📁 Certifications</summary>
-
-[Open certifications folder](./Certifications/)
-
-- [Python for Data Science · IBM Skills Developer Network](https://courses.skillsnet.simplilearn.com/certificates/5aa78e8abd03441a8e0b7015b3cb1dc7)
-- [Data Scientist · Simplilearn](https://success.simplilearn.com/b00b759f-7c8e-4a59-8ac7-60e36ff92c99)
-- Python for Data Science · Simplilearn
-- Data Science with Python · Simplilearn
-- Machine Learning · Simplilearn
-- Tableau Training · Simplilearn
-- Data Science Capstone Project · Simplilearn
-- Big Data · IIT Kanpur
-- Deep Learning · IIT Ropar
-- [Data Science 101](https://courses.cognitiveclass.ai/certificates/359b6ebdcaad4f1a8827075caa830e12)
-- [Deep Learning with TensorFlow · IBM Skills Developer Network](https://courses.skillsnet.simplilearn.com/certificates/d49a4c8bc38144aca4cbde133894b1eb)
-- [Deep Learning Fundamentals](https://courses.cognitiveclass.ai/certificates/cd2448c30a9044efad798b21b66a8944)
-- [Prompt Engineering for Everyone](https://courses.cognitiveclass.ai/certificates/d03ed879684747a992f12bb6a51ff53d)
-- [Front End Technologies](https://courses.ibmcep.cognitiveclass.ai/certificates/42b447b463bf4a60849f680a8d4aaf67)
-
-</details>
+[Certifications](./Certifications/)
