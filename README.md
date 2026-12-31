@@ -22,8 +22,7 @@ I'm a PhD student at Gauhati University, working on information geometry, optimi
 
 ### [Pinehold](https://github.com/nemesis720/pinehold-research)
 
-An offline survival game for desktop and Android. You scavenge, build a shelter before dark, and eventually run a town on its own power grid. I made it with AI assistants, and kept version 7.0.1 as it was so I can study how the design changed along the way.
-
+An offline survival game for desktop and Android. You scavenge, build a shelter before dark, and eventually run a town on its own power grid. I made it with AI assistants, and kept version 7.0.1 as it was so I can the game generation capabilities of AI models.
 <a href="https://github.com/nemesis720/pinehold-research"><img width="100%" src="./figures/pinehold.webp" alt="Pixel art of Pinehold at dusk: a still lake below pine woods and mountains, with one small lit cabin on the far shore"></a>
 
 <br>
