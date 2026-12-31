@@ -112,7 +112,7 @@ Lock selected apps with your phone’s screen lock or a separate PIN. PaperShell
   <img width="100%" src="./figures/fisher-light.svg" alt="An SGD path drifts down a narrow tilted valley and settles near the minimum. A solid ellipse follows the tilt of the valley. A dashed ellipse is shorter and has no tilt.">
 </picture>
 
-A toy version of what I work on. The line is SGD settling into a minimum. The solid ellipse measures distance there with the full Fisher matrix, and the dashed one keeps only its diagonal, which is the usual shortcut. The shortcut loses the tilt of the valley. ([Code for this figure](./figures/fisher.py))
+SGD settling into a minimum, with the full Fisher matrix (solid) and its diagonal (dashed). ([Code for this figure](./figures/fisher.py))
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./figures/research-map-dark.svg">
@@ -126,26 +126,42 @@ Filled dots are out. Open ones are still in progress.
 **[Fisher-Geometric Sharpness, Local SGD Fluctuations, and the Effect of Fisher Diagonalization](https://arxiv.org/abs/2612.43314)**<br>
 Md Sakir Ahmed, Kumaresh Sarmah. arXiv preprint, December 2026.
 
-How much does the diagonal shortcut change a curvature measurement? If the Fisher matrix matches the curvature, the eigenvalues we measure should all be 1.
+Our work investigates the impact of replacing the Fisher information matrix with its diagonal on curvature estimation for neural networks. To understand the impact of the off-diagonal Fisher, we compare the results with both denominators in the Fisher–Krylov subspace and in a Gaussian subspace. For the three CIFAR-10 checkpoints examined, the average mean absolute deviation of the projected generalized eigenvalues from unity is 0.0139 and 161.93 respectively, for the full Fisher and its diagonal, at $k=24$. The comparison is therefore highly sensitive to both scaling and subspace.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./figures/deviation-dark.svg">
   <img width="640" src="./figures/deviation-light.svg" alt="Dot plot on a log scale. In directions picked by the Fisher matrix, the full Fisher is off by about 0.014, the diagonal by about 160, and the rescaled diagonal by about 1.2. In random directions, the full Fisher is off by about 0.07 and the diagonal by about 0.26.">
 </picture>
 
-Three CIFAR-10 checkpoints, 24 directions each. The diagonal is off by about 160 in the directions the Fisher matrix picks out. Most of that is scale: one rescaling factor brings it down to about 1.2. In random directions the gap is only 3 to 4 times. So the answer depends on where you look. (Tables 14 and 17 in the paper.)
+Deviation from 1 at the three CIFAR-10 checkpoints (Tables 14 and 17 in the paper).
+
+<details>
+<summary>Full abstract</summary>
+
+Our work investigates the impact of replacing the Fisher information matrix with its diagonal on curvature estimation for neural networks. We know that when the Fisher metric is non-degenerate, then the trace and eigenvalues of the Hessian relative to the Fisher metric are invariant under smooth invertible reparametrizations at a stationary point. For a local diffusion approximation of plain stochastic gradient descent, Fisher-proportional noise and commutation of the Hessian and Fisher yield a Gaussian volume factor proportional to $\det(G^{-1}H)^{-1/2}$. The mass of the basin also depends on the stationary density at the minimum. We investigate the curvatures at trained MNIST and CIFAR-10 checkpoints. For the architectures studied, the Hessian and model Fisher diagonals coincide on the same inputs wherever activation and pooling decisions are locally fixed. This gives a ground truth for our probe estimates. To understand the impact of the off-diagonal Fisher, we compare the results with both denominators in the Fisher–Krylov subspace and in a Gaussian subspace. For the three CIFAR-10 checkpoints examined, the average mean absolute deviation of the projected generalized eigenvalues from unity is 0.0139 and 161.93 respectively, for the full Fisher and its diagonal, at $k=24$. For the diagonal case, by fitting a scalar to each retained subspace, we can get an in-sample value of 1.196, with an average relative Frobenius error of 0.682. The diagonal-to-full deviation ratio ranges from approximately 11,300 to 12,000 in the Fisher–Krylov subspace and from 3.37 to 4.13 in Gaussian subspaces. The comparison is therefore highly sensitive to both scaling and subspace.
+
+</details>
 
 **[Fisher-Geometric Sharpness and the Implicit Bias of SGD toward Flat Minima](https://arxiv.org/abs/2606.20469)**<br>
 Md Sakir Ahmed, Kumaresh Sarmah, Hemen Dutta. arXiv preprint, June 2026.
 
-Our first attempt at this question. The December paper revises and replaces its main claim, so read that one first. The starting point still holds:
+The December paper revises and replaces the main claim of this one.
+
+We define Riemannian sharpness mathematically and prove that it is invariant under smooth, function-preserving reparametrizations, which directly addresses the critique of Dinh et al. in the paper “Sharp minima can generalize for deep nets”.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./figures/rescaling-dark.svg">
   <img width="640" src="./figures/rescaling-light.svg" alt="Contours of a loss with two weights. Two points on the same valley floor compute the same function. Plain sharpness is 2.0 at one and 9.1 at the other. Sharpness relative to the Fisher matrix is 1 at both.">
 </picture>
 
-A network with two weights, where only their product matters. Both dots are the same function, but one looks over four times sharper. Measured relative to the Fisher matrix, they are equal.
+Two weights, one function: Euclidean sharpness differs between the dots, Riemannian sharpness does not.
+
+<details>
+<summary>Full abstract</summary>
+
+A widely held intuition in deep learning is that stochastic gradient descent (SGD) implicitly favors flat minima and that flat minima generalize better, but the standard Euclidean measures of flatness like the trace or maximum eigenvalue of the loss Hessian are not invariant under reparametrizations that preserve the network function, which undermines the theoretical foundations of this narrative. In this study we resolve this issue by grounding flatness in the Riemannian geometry of the statistical manifold induced by the Fisher Information Matrix (FIM). We define Riemannian sharpness mathematically and prove that it is invariant under smooth, function-preserving reparametrizations, which directly addresses the critique of Dinh et al. in the paper “Sharp minima can generalize for deep nets”. We note that this invariance is a property of the true FIM; the diagonal empirical estimator used in practice (and in all experiments below) inherits invariance only approximately, and exact invariance under arbitrary reparametrizations would require structured estimators such as K-FAC. We formalize the gradient noise of mini-batch SGD as having a covariance structure proportional to the FIM, derive the stationary distribution of the resulting stochastic differential equation and then show that the probability mass is exponentially concentrated at Riemannian-flat minima. A PAC-Bayes generalization bound controlled explicitly by $S_R$ formally links this geometric bias to test performance. Our experiments on MNIST and CIFAR-10 confirm that $S_R$ reliably tracks generalization in ways that Euclidean sharpness does not, and that its scaling with $\eta/B$ matches the theoretical predictions. Together these results provide a rigorous, reparametrization-invariant account of why flat minima generalize.
+
+</details>
 
 **[Advancements in SQL Query Generation Schemes in the Field of Natural Language Processing: A Comprehensive Overview](https://doi.org/10.1007/978-981-96-7742-9_6)**<br>
 Md Sakir Ahmed, Abhishek Khajuria, Manas Jyoti Gogoi, Palash Jyoti Goswami, Penugonda Gowri Shankar, Pranjal Barman, Debajit Sarma. ICDEC 2024, Springer, 2026.
