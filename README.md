@@ -43,7 +43,7 @@ Lets me walk away from my desk while an experiment runs. The notebook runs on a 
 
 ### [Gust](https://github.com/nemesis720/Gust)
 
-A tiny offline Android music player (109 KB) with a live OpenGL grass field that moves with the music. It supports playlists, an equalizer, album art, folder refresh and MP3/FLAC tag editing, without internet access, ads or tracking. [Download 0.5](https://github.com/nemesis720/Gust/releases/tag/v0.5).
+A tiny offline Android music player (109 KB) with a live OpenGL grass field that moves with the music. It supports playlists, an equalizer, album art, folder refresh and MP3/FLAC tag editing, without internet access, ads or tracking. [Download 0.5.1](https://github.com/nemesis720/Gust/releases/tag/v0.5.1).
 
 <table>
   <tr>
