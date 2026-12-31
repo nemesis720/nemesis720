@@ -45,7 +45,20 @@ Lets me walk away from my desk while an experiment runs. The notebook runs on a 
 
 A tiny offline Android music player (92 KB) with a live OpenGL grass field that moves with the music. It supports playlists, folder refresh and MP3/FLAC tag editing, without internet access, ads or tracking. [Download 0.4](https://github.com/nemesis720/Gust/releases/tag/v0.4).
 
-<a href="https://github.com/nemesis720/Gust"><img width="100%" src="https://raw.githubusercontent.com/nemesis720/Gust/v0.4/docs/preview.webp" alt="Gust's music player in Storm, Evening and Night themes, and its music library"></a>
+<table>
+  <tr>
+    <th>Storm</th>
+    <th>Evening</th>
+    <th>Night</th>
+    <th>Music library</th>
+  </tr>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/nemesis720/Gust/v0.4/docs/screenshots/storm.png" alt="Gust player in the Storm theme" width="190"></td>
+    <td><img src="https://raw.githubusercontent.com/nemesis720/Gust/v0.4/docs/screenshots/evening.png" alt="Gust player in the Evening theme" width="190"></td>
+    <td><img src="https://raw.githubusercontent.com/nemesis720/Gust/v0.4/docs/screenshots/night.png" alt="Gust player in the Night theme" width="190"></td>
+    <td><img src="https://raw.githubusercontent.com/nemesis720/Gust/v0.4/docs/screenshots/library.png" alt="Gust music library in the Night theme" width="190"></td>
+  </tr>
+</table>
 
 <br>
 
