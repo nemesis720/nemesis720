@@ -66,7 +66,7 @@ A tiny offline Android music player (92 KB) with a live OpenGL grass field that 
 
 A notes app for Android that asks for no permissions and never goes online. There's no backup either, so uninstalling it deletes your notes. [Download 1.2.2](https://github.com/nemesis720/paperfin/releases/tag/1.2.2).
 
-<table>
+<table align="center">
   <tr>
     <th>Welcome</th>
     <th>Notes</th>
