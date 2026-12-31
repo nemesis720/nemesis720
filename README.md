@@ -41,6 +41,14 @@ Lets me walk away from my desk while an experiment runs. The notebook runs on a 
 
 <br>
 
+### [Gust](https://github.com/nemesis720/Gust)
+
+A tiny offline Android music player (92 KB) with a live OpenGL grass field that moves with the music. It supports playlists, folder refresh and MP3/FLAC tag editing, without internet access, ads or tracking. [Download 0.4](https://github.com/nemesis720/Gust/releases/tag/v0.4).
+
+<a href="https://github.com/nemesis720/Gust"><img width="100%" src="https://raw.githubusercontent.com/nemesis720/Gust/v0.4/docs/preview.webp" alt="Gust's music player in Storm, Evening and Night themes, and its music library"></a>
+
+<br>
+
 ### [PaperFin](https://github.com/nemesis720/paperfin)
 
 A notes app for Android that asks for no permissions and never goes online. There's no backup either, so uninstalling it deletes your notes. [Download 1.2.2](https://github.com/nemesis720/paperfin/releases/tag/1.2.2).
