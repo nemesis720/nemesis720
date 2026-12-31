@@ -50,13 +50,13 @@ A tiny offline Android music player (109 KB) with a live OpenGL grass field that
     <th>Storm</th>
     <th>Evening</th>
     <th>Night</th>
-    <th>Music library</th>
+    <th>Themes and menu</th>
   </tr>
   <tr>
-    <td><img src="https://raw.githubusercontent.com/nemesis720/Gust/v0.4/docs/screenshots/storm.png" alt="Gust player in the Storm theme" width="190"></td>
-    <td><img src="https://raw.githubusercontent.com/nemesis720/Gust/v0.4/docs/screenshots/evening.png" alt="Gust player in the Evening theme" width="190"></td>
-    <td><img src="https://raw.githubusercontent.com/nemesis720/Gust/v0.4/docs/screenshots/night.png" alt="Gust player in the Night theme" width="190"></td>
-    <td><img src="https://raw.githubusercontent.com/nemesis720/Gust/v0.4/docs/screenshots/library.png" alt="Gust music library in the Night theme" width="190"></td>
+    <td><img src="https://raw.githubusercontent.com/nemesis720/Gust/cbfa6665385fb74f00f9bdc535c00ff5f5d8073f/docs/screenshots/storm.png" alt="Gust player in the Storm theme" width="190"></td>
+    <td><img src="https://raw.githubusercontent.com/nemesis720/Gust/cbfa6665385fb74f00f9bdc535c00ff5f5d8073f/docs/screenshots/evening.png" alt="Gust player in the Evening theme" width="190"></td>
+    <td><img src="https://raw.githubusercontent.com/nemesis720/Gust/cbfa6665385fb74f00f9bdc535c00ff5f5d8073f/docs/screenshots/night.png" alt="Gust player in the Night theme" width="190"></td>
+    <td><img src="https://raw.githubusercontent.com/nemesis720/Gust/cbfa6665385fb74f00f9bdc535c00ff5f5d8073f/docs/screenshots/menu.png" alt="Gust menu in the Night theme, with the four themes, equalizer and album art" width="190"></td>
   </tr>
 </table>
 
