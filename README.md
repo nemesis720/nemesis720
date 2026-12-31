@@ -22,14 +22,14 @@ I'm a PhD student at Gauhati University, working on information geometry, optimi
 
 ### [Pinehold](https://github.com/nemesis720/pinehold-research)
 
-An offline survival game for desktop and Android. You scavenge, build a shelter before dark, and eventually run a town on its own power grid. I made it with AI assistants, and kept version 7.0.1 as it was so I can the game generation capabilities of AI models.
+An offline survival game for desktop and Android. You scavenge, build a shelter before dark, and eventually run a town on its own power grid. I made it with AI assistants, and kept version 7.0.1 as it was so I can evaluate the game generation capabilities of AI models.
 <a href="https://github.com/nemesis720/pinehold-research"><img width="100%" src="./figures/pinehold.webp" alt="Pixel art of Pinehold at dusk: a still lake below pine woods and mountains, with one small lit cabin on the far shore"></a>
 
 <br>
 
 ### [PocketLab](https://github.com/nemesis720/PocketLab)
 
-Lets me walk away from my desk while an experiment runs. The notebook runs on a Windows PC (CPU, CUDA or DirectML), and I check plots and run cells from my phone. There's a [phone demo](https://github.com/nemesis720/PocketLab/blob/main/docs/phone-demo.mp4).
+I made this app combo to keep track of what is happening in my PC while I make myself some tea in the kitchen. [phone demo](https://github.com/nemesis720/PocketLab/blob/main/docs/phone-demo.mp4).
 
 <a href="https://github.com/nemesis720/PocketLab"><img width="100%" src="./figures/pocketlab.webp" alt="Pixel art for PocketLab: an empty chair at a desk by a rainy window, with a plot still being drawn on the monitor"></a>
 
@@ -90,7 +90,7 @@ Honestly...I didn't know about google keep and my stock android didn't have one 
 
 #### <img src="./figures/papermoth.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;[PaperMoth](https://github.com/nemesis720/papermoth) · Keyboard
 
-A simple keyboard that doesn't store your data cause why not? [Download 0.6](https://github.com/nemesis720/papermoth/releases/tag/v0.6).
+A simple keyboard that doesn't store what you type cause why not? [Download 0.6](https://github.com/nemesis720/papermoth/releases/tag/v0.6).
 
 <details>
 <summary>Preview the four keyboard themes</summary>
@@ -103,7 +103,7 @@ A simple keyboard that doesn't store your data cause why not? [Download 0.6](htt
 
 #### <img src="./figures/papershell.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;[PaperShell](https://github.com/nemesis720/papershell) · App lock
 
-The available alternatives of app locks are generally filled with ads and again we are granting accessibility and permissions like "drawing over other apps" which raises privacy issues. So I made this open source alternative so that people can use it and see the source code themselves and verify the privacy aspect.[Download 0.4](https://github.com/nemesis720/papershell/releases/tag/v0.4).
+The available alternatives of app locks are generally filled with ads and again we are granting accessibility and permissions like "drawing over other apps" which raises privacy issues. So I made this open source alternative so that people can use it and see the source code themselves and verify the privacy aspect. Its important to note that Papershell also needs accessibility access but it has no internet access. [Download 0.4](https://github.com/nemesis720/papershell/releases/tag/v0.4).
 
 <br>
 
