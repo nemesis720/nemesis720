@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16 16 76 76" width="152" height="152">
+  <title>PaperMoth</title>
+  <rect x="16" y="16" width="76" height="76" rx="17" fill="#000"/>
+  <g transform="translate(19.3570 23.4730) scale(0.686)">
+    <path fill="#D5C5FF" stroke="#D5C5FF" stroke-width=".35" d="M49,24 L33,12 L31,17 L36,22 Z"/>
+    <path fill="#9984BD" stroke="#9984BD" stroke-width=".35" d="M49,24 L36,22 L41,25 Z"/>
+    <path fill="#9984BD" stroke="#9984BD" stroke-width=".35" d="M47,50 L30,56 L27,72 L38,77 Z"/>
+    <path fill="#72618E" stroke="#72618E" stroke-width=".35" d="M47,50 L38,77 L49,66 Z"/>
+    <path fill="#F0EBFF" stroke="#F0EBFF" stroke-width=".35" d="M47,29 L28,34 L33,46 Z"/>
+    <path fill="#E3D6FF" stroke="#E3D6FF" stroke-width=".35" d="M28,34 L7,60 L33,46 Z"/>
+    <path fill="#D5C5FF" stroke="#D5C5FF" stroke-width=".35" d="M7,60 L20,66 L33,46 Z"/>
+    <path fill="#B7A1E2" stroke="#B7A1E2" stroke-width=".35" d="M20,66 L33,60 L33,46 Z"/>
+    <path fill="#9984BD" stroke="#9984BD" stroke-width=".35" d="M33,60 L48,50 L33,46 Z"/>
+    <path fill="#CEB2FF" stroke="#CEB2FF" stroke-width=".35" d="M47,29 L48,50 L33,46 Z"/>
+    <path fill="#080B12" stroke="#080B12" stroke-width=".35" d="M29,45 L34,50 L29,55 L24,50 Z"/>
+    <path fill="#F8F5FF" stroke="#F8F5FF" stroke-width=".35" d="M29,47.6 L31.4,50 L29,52.4 L26.6,50 Z"/>
+    <path fill="#F8F5FF" stroke="#F8F5FF" stroke-width=".35" d="M50.5,19 L45,24 L44,33 L50.5,36 Z"/>
+    <path fill="#F0EBFF" stroke="#F0EBFF" stroke-width=".35" d="M50.5,36 L44,33 L44.5,48 L50.5,52 Z"/>
+    <path fill="#E3D6FF" stroke="#E3D6FF" stroke-width=".35" d="M50.5,52 L44.5,48 L46.5,64 L50.5,74 Z"/>
+    <path fill="#D5C5FF" stroke="#D5C5FF" stroke-width=".35" d="M52,24 L68,12 L70,17 L65,22 Z"/>
+    <path fill="#9984BD" stroke="#9984BD" stroke-width=".35" d="M52,24 L65,22 L60,25 Z"/>
+    <path fill="#9984BD" stroke="#9984BD" stroke-width=".35" d="M54,50 L71,56 L74,72 L63,77 Z"/>
+    <path fill="#72618E" stroke="#72618E" stroke-width=".35" d="M54,50 L63,77 L52,66 Z"/>
+    <path fill="#F0EBFF" stroke="#F0EBFF" stroke-width=".35" d="M54,29 L73,34 L68,46 Z"/>
+    <path fill="#E3D6FF" stroke="#E3D6FF" stroke-width=".35" d="M73,34 L94,60 L68,46 Z"/>
+    <path fill="#D5C5FF" stroke="#D5C5FF" stroke-width=".35" d="M94,60 L81,66 L68,46 Z"/>
+    <path fill="#B7A1E2" stroke="#B7A1E2" stroke-width=".35" d="M81,66 L68,60 L68,46 Z"/>
+    <path fill="#9984BD" stroke="#9984BD" stroke-width=".35" d="M68,60 L53,50 L68,46 Z"/>
+    <path fill="#CEB2FF" stroke="#CEB2FF" stroke-width=".35" d="M54,29 L53,50 L68,46 Z"/>
+    <path fill="#080B12" stroke="#080B12" stroke-width=".35" d="M72,45 L67,50 L72,55 L77,50 Z"/>
+    <path fill="#F8F5FF" stroke="#F8F5FF" stroke-width=".35" d="M72,47.6 L69.6,50 L72,52.4 L74.4,50 Z"/>
+    <path fill="#F8F5FF" stroke="#F8F5FF" stroke-width=".35" d="M50.5,19 L56,24 L57,33 L50.5,36 Z"/>
+    <path fill="#F0EBFF" stroke="#F0EBFF" stroke-width=".35" d="M50.5,36 L57,33 L56.5,48 L50.5,52 Z"/>
+    <path fill="#E3D6FF" stroke="#E3D6FF" stroke-width=".35" d="M50.5,52 L56.5,48 L54.5,64 L50.5,74 Z"/>
+    <path fill="#080B12" stroke="#080B12" stroke-width=".35" d="M48.3,25.5 a1.5,1.5 0,1 0,-3,0 a1.5,1.5 0,1 0,3,0"/>
+    <path fill="#080B12" stroke="#080B12" stroke-width=".35" d="M55.7,25.5 a1.5,1.5 0,1 0,-3,0 a1.5,1.5 0,1 0,3,0"/>
+  </g>
+</svg>

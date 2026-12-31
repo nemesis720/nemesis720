@@ -9,6 +9,7 @@
   <a href="https://www.linkedin.com/in/md-sakir-ahmed-17a334237/">LinkedIn</a> &emsp;
   <a href="https://orcid.org/0009-0009-7481-0835">ORCID</a> &emsp;
   <a href="#software">Software</a> &emsp;
+  <a href="#paper-family">Paper&nbsp;family</a> &emsp;
   <a href="#papers">Papers</a> &emsp;
   <a href="#ongoing-projects">Ongoing&nbsp;projects</a> &emsp;
   <a href="#experience">Experience</a> &emsp;
@@ -41,9 +42,13 @@ Lets me walk away from my desk while an experiment runs. The notebook runs on a 
 
 <br>
 
-### [Gust](https://github.com/nemesis720/Gust)
+### Paper family
 
-A tiny offline Android music player (109 KB) with a live OpenGL grass field that moves with the music. It supports playlists, an equalizer, album art, folder refresh and MP3/FLAC tag editing, without internet access, ads or tracking. [Download 0.5.1](https://github.com/nemesis720/Gust/releases/tag/v0.5.1).
+I built four Android apps for everyday use. They all work offline on Android 8.0 or later, with no ads or tracking.
+
+#### <img src="./figures/paperwren.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;[PaperWren](https://github.com/nemesis720/paperwren) · Music
+
+Play music from a folder on your phone while a field of grass moves in time with the song. Build playlists, adjust the equalizer, change album art and edit MP3 or FLAC tags. [Download 0.6](https://github.com/nemesis720/paperwren/releases/tag/v0.6).
 
 <table>
   <tr>
@@ -53,18 +58,18 @@ A tiny offline Android music player (109 KB) with a live OpenGL grass field that
     <th>Themes and menu</th>
   </tr>
   <tr>
-    <td><img src="https://raw.githubusercontent.com/nemesis720/Gust/cbfa6665385fb74f00f9bdc535c00ff5f5d8073f/docs/screenshots/storm.png" alt="Gust player in the Storm theme" width="190"></td>
-    <td><img src="https://raw.githubusercontent.com/nemesis720/Gust/cbfa6665385fb74f00f9bdc535c00ff5f5d8073f/docs/screenshots/evening.png" alt="Gust player in the Evening theme" width="190"></td>
-    <td><img src="https://raw.githubusercontent.com/nemesis720/Gust/cbfa6665385fb74f00f9bdc535c00ff5f5d8073f/docs/screenshots/night.png" alt="Gust player in the Night theme" width="190"></td>
-    <td><img src="https://raw.githubusercontent.com/nemesis720/Gust/cbfa6665385fb74f00f9bdc535c00ff5f5d8073f/docs/screenshots/menu.png" alt="Gust menu in the Night theme, with the four themes, equalizer and album art" width="190"></td>
+    <td><img src="https://raw.githubusercontent.com/nemesis720/paperwren/v0.6/docs/screenshots/storm.png" alt="PaperWren player in the Storm theme" width="190"></td>
+    <td><img src="https://raw.githubusercontent.com/nemesis720/paperwren/v0.6/docs/screenshots/evening.png" alt="PaperWren player in the Evening theme" width="190"></td>
+    <td><img src="https://raw.githubusercontent.com/nemesis720/paperwren/v0.6/docs/screenshots/night.png" alt="PaperWren player in the Night theme" width="190"></td>
+    <td><img src="https://raw.githubusercontent.com/nemesis720/paperwren/v0.6/docs/screenshots/menu.png" alt="PaperWren menu in the Night theme, with the four themes, equalizer and album art" width="190"></td>
   </tr>
 </table>
 
 <br>
 
-### [PaperFin](https://github.com/nemesis720/paperfin)
+#### <img src="./figures/paperfin.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;[PaperFin](https://github.com/nemesis720/paperfin) · Notes
 
-A notes app for Android that asks for no permissions and never goes online. There's no backup either, so uninstalling it deletes your notes. [Download 1.2.2](https://github.com/nemesis720/paperfin/releases/tag/1.2.2).
+Write notes and checklists, pin favorites and color-code entries. Everything stays on your device. **Version 1.2.3 installs separately.** Keep the previous app installed until you’ve copied your notes. [Download 1.2.3](https://github.com/nemesis720/paperfin/releases/tag/1.2.3).
 
 <table align="center">
   <tr>
@@ -78,6 +83,25 @@ A notes app for Android that asks for no permissions and never goes online. Ther
     <td><img src="https://raw.githubusercontent.com/nemesis720/paperfin/fa2d5832bac5f3721aecbe8be731abe4c73b6151/screenshots/editor-dark.webp" alt="PaperFin editor in the dark theme, showing a saved sample note" width="190"></td>
   </tr>
 </table>
+
+<br>
+
+#### <img src="./figures/papermoth.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;[PaperMoth](https://github.com/nemesis720/papermoth) · Keyboard
+
+Type with offline English suggestions, undo a correction with backspace or slide along the space bar to move the cursor. Only words you explicitly add go into your personal dictionary. [Download 0.6](https://github.com/nemesis720/papermoth/releases/tag/v0.6).
+
+<details>
+<summary>Preview the four keyboard themes</summary>
+
+<img src="https://raw.githubusercontent.com/nemesis720/papermoth/v0.6/docs/preview.png" width="720" alt="PaperMoth keyboard in four color themes">
+
+</details>
+
+<br>
+
+#### <img src="./figures/papershell.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;[PaperShell](https://github.com/nemesis720/papershell) · App lock
+
+Lock selected apps with your phone’s screen lock or a separate PIN. PaperShell uses Android’s accessibility service to detect when a protected app opens. You enable that access during setup. [Download 0.4](https://github.com/nemesis720/papershell/releases/tag/v0.4).
 
 <br>
 

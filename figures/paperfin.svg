@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16 16 76 76" width="152" height="152">
+  <title>PaperFin</title>
+  <rect x="16" y="16" width="76" height="76" rx="17" fill="#000"/>
+  <g transform="translate(24.7100 28.4800) scale(0.58)">
+    <path fill="#50A99E" stroke="#50A99E" stroke-width=".32" d="M33,45 L3,17 L10,46 L3,73 Z"/>
+    <path fill="#AFEFE7" stroke="#AFEFE7" stroke-width=".32" d="M3,17 L33,45 L10,46 Z"/>
+    <path fill="#7DE5D8" stroke="#7DE5D8" stroke-width=".32" d="M3,73 L19,45 L33,45 Z"/>
+    <path fill="#54BBAF" stroke="#54BBAF" stroke-width=".32" d="M40,31 L46,6 L72,22 L74,41 Z"/>
+    <path fill="#CBF4F0" stroke="#CBF4F0" stroke-width=".32" d="M46,6 L72,22 L55,24 Z"/>
+    <path fill="#377E76" stroke="#377E76" stroke-width=".32" d="M42,60 L63,82 L69,60 Z"/>
+    <path fill="#6BE1D3" stroke="#6BE1D3" stroke-width=".32" d="M26,45 L61,16 L98,40 L66,72 Z"/>
+    <path fill="#CEF8F3" stroke="#CEF8F3" stroke-width=".32" d="M26,45 L61,16 L67,39 Z"/>
+    <path fill="#8FE8DE" stroke="#8FE8DE" stroke-width=".32" d="M61,16 L98,40 L67,39 Z"/>
+    <path fill="#5CC2B5" stroke="#5CC2B5" stroke-width=".32" d="M26,45 L67,39 L66,72 Z"/>
+    <path fill="#9CEDE2" stroke="#9CEDE2" stroke-width=".32" d="M67,39 L98,40 L66,72 Z"/>
+    <path fill="#EAFBF9" stroke="#EAFBF9" stroke-width=".32" d="M67,39 L98,40 L82,52 Z"/>
+    <path fill="#3E837A" stroke="#3E837A" stroke-width=".32" d="M65,40 L40,75 L40,53 Z"/>
+    <path fill="#B6F0E9" stroke="#B6F0E9" stroke-width=".32" d="M40,53 L40,75 L50,51 Z"/>
+    <path fill="#080B12" stroke="#080B12" stroke-width=".32" d="M83,35 a3.2,3.2 0,1 0,-6.4,0 a3.2,3.2 0,1 0,6.4,0"/>
+  </g>
+</svg>

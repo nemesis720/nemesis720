@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16 16 76 76" width="152" height="152">
+  <title>PaperWren</title>
+  <rect x="16" y="16" width="76" height="76" rx="17" fill="#000"/>
+  <g transform="translate(19.3160 23.9850) scale(0.667)">
+    <path fill="#FFE0B8" stroke="#FFE0B8" stroke-width=".35" d="M12,20 L23,13 L33,46 Z"/>
+    <path fill="#BB8752" stroke="#BB8752" stroke-width=".35" d="M23,13 L42,38 L36,51 L33,46 Z"/>
+    <path fill="#96683F" stroke="#96683F" stroke-width=".35" d="M53,66 L56,66 L54,79 L52,79 Z"/>
+    <path fill="#96683F" stroke="#96683F" stroke-width=".35" d="M61,64 L64,63 L64,79 L62,79 Z"/>
+    <path fill="#FFE9D2" stroke="#FFE9D2" stroke-width=".35" d="M58,29 L66,18 L78,23 Z"/>
+    <path fill="#FFE0B8" stroke="#FFE0B8" stroke-width=".35" d="M58,29 L78,23 L79,31 Z"/>
+    <path fill="#FFF6ED" stroke="#FFF6ED" stroke-width=".35" d="M78,23 L92,19 L79,31 Z"/>
+    <path fill="#FFCC90" stroke="#FFCC90" stroke-width=".35" d="M58,29 L79,31 L79,46 Z"/>
+    <path fill="#FFBC70" stroke="#FFBC70" stroke-width=".35" d="M58,29 L79,46 L70,61 Z"/>
+    <path fill="#E3A565" stroke="#E3A565" stroke-width=".35" d="M58,29 L70,61 L54,69 Z"/>
+    <path fill="#BB8752" stroke="#BB8752" stroke-width=".35" d="M42,38 L58,29 L54,69 Z"/>
+    <path fill="#BB8752" stroke="#BB8752" stroke-width=".35" d="M33,46 L42,38 L54,69 Z"/>
+    <path fill="#96683F" stroke="#96683F" stroke-width=".35" d="M33,46 L54,69 L38,61 Z"/>
+    <path fill="#FFE9D2" stroke="#FFE9D2" stroke-width=".35" d="M55,36 L63,51 L27,57 Z"/>
+    <path fill="#FFCC90" stroke="#FFCC90" stroke-width=".35" d="M63,51 L27,57 L48,61 Z"/>
+    <path fill="#080B12" stroke="#080B12" stroke-width=".35" d="M73.1,24.5 a2.1,2.1 0,1 0,-4.2,0 a2.1,2.1 0,1 0,4.2,0"/>
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16 16 76 76" width="152" height="152">
+  <title>PaperShell</title>
+  <rect x="16" y="16" width="76" height="76" rx="17" fill="#000"/>
+  <g transform="translate(17.5350 18.9650) scale(0.715)">
+    <path fill="#68AA7C" stroke="#68AA7C" stroke-width=".35" d="M19,60 L9,65 L24,66 Z"/>
+    <path fill="#80C995" stroke="#80C995" stroke-width=".35" d="M24,58 L39,58 L35,74 Z"/>
+    <path fill="#4D815F" stroke="#4D815F" stroke-width=".35" d="M24,58 L35,74 L24,74 Z"/>
+    <path fill="#80C995" stroke="#80C995" stroke-width=".35" d="M57,58 L72,58 L62,74 Z"/>
+    <path fill="#4D815F" stroke="#4D815F" stroke-width=".35" d="M72,58 L73,74 L62,74 Z"/>
+    <path fill="#B1EAC0" stroke="#B1EAC0" stroke-width=".35" d="M72,56 L82,40 L86,54 Z"/>
+    <path fill="#DFF8E7" stroke="#DFF8E7" stroke-width=".35" d="M82,40 L93,45 L86,54 Z"/>
+    <path fill="#94E3AC" stroke="#94E3AC" stroke-width=".35" d="M93,45 L92,53 L86,54 Z"/>
+    <path fill="#68AA7C" stroke="#68AA7C" stroke-width=".35" d="M72,56 L86,54 L76,62 Z"/>
+    <path fill="#F2FBF4" stroke="#F2FBF4" stroke-width=".35" d="M37,24 L57,24 L47,38 Z"/>
+    <path fill="#DFF8E7" stroke="#DFF8E7" stroke-width=".35" d="M23,39 L37,24 L47,38 Z"/>
+    <path fill="#B1EAC0" stroke="#B1EAC0" stroke-width=".35" d="M23,39 L47,38 L33,47 Z"/>
+    <path fill="#B1EAC0" stroke="#B1EAC0" stroke-width=".35" d="M57,24 L71,39 L47,38 Z"/>
+    <path fill="#94E3AC" stroke="#94E3AC" stroke-width=".35" d="M71,39 L47,38 L61,47 Z"/>
+    <path fill="#C7F0D2" stroke="#C7F0D2" stroke-width=".35" d="M17,61 L23,39 L33,47 Z"/>
+    <path fill="#94E3AC" stroke="#94E3AC" stroke-width=".35" d="M17,61 L33,47 L35,61 Z"/>
+    <path fill="#80C995" stroke="#80C995" stroke-width=".35" d="M47,38 L33,47 L35,61 L59,61 L61,47 Z"/>
+    <path fill="#68AA7C" stroke="#68AA7C" stroke-width=".35" d="M71,39 L61,47 L78,61 Z"/>
+    <path fill="#4D815F" stroke="#4D815F" stroke-width=".35" d="M61,47 L59,61 L78,61 Z"/>
+    <path fill="#080B12" stroke="#080B12" stroke-width=".35" d="M50.6,47.5 a3.6,3.6 0,1 0,-7.2,0 a3.6,3.6 0,1 0,7.2,0"/>
+    <path fill="#080B12" stroke="#080B12" stroke-width=".35" d="M45.6,49 L48.4,49 L50.6,58 L43.4,58 Z"/>
+    <path fill="#080B12" stroke="#080B12" stroke-width=".35" d="M89.2,47 a1.7,1.7 0,1 0,-3.4,0 a1.7,1.7 0,1 0,3.4,0"/>
+  </g>
+</svg>
