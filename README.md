@@ -69,7 +69,7 @@ Play music from a folder on your phone while a field of grass moves in time with
 
 #### <img src="./figures/paperfin.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;[PaperFin](https://github.com/nemesis720/paperfin) · Notes
 
-Write notes and checklists, pin favorites and color-code entries. Everything stays on your device. **Version 1.2.3 installs separately.** Keep the previous app installed until you’ve copied your notes. [Download 1.2.3](https://github.com/nemesis720/paperfin/releases/tag/1.2.3).
+Write notes and checklists, pin favorites and color-code entries. Everything stays on your device. Version 1.2.5 adds copy, cut and plain-text paste. Install over 1.2.3. If you use 1.2.2 or earlier, keep the old app installed to retain your notes. [Download 1.2.5](https://github.com/nemesis720/paperfin/releases/tag/1.2.5).
 
 <table align="center">
   <tr>
