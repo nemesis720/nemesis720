@@ -175,12 +175,16 @@ A review of methods that turn plain-language questions into SQL, from Seq2SQL to
 **[A Comprehensive Investigation on the Performance of Traditional Machine Learning in Comparison to Deep Learning for Early Cardiovascular Disease Diagnosis](https://doi.org/10.1007/978-981-97-3601-0_4)**<br>
 Md. Sakir Ahmed, Gypsy Nandi, Abhijit Bora. NICEDT 2024, Springer.
 
-On a small dataset, Gaussian naive Bayes (88.2% accuracy) slightly beat the best neural network (87.2%).
+Compares machine learning with deep learning for diagnosing cardiovascular disease early, to see who is at risk and which algorithms predict it more accurately. Gaussian naive Bayes was the best of the machine learning models, with 88.2% accuracy. An ANN was the best of the deep learning models, with 87.2%. The dataset was small, which put deep learning at a disadvantage.
+
+The goal is a roadmap for choosing algorithms for early-detection tools, which may also help in studying the risk factors.
 
 **[A Comprehensive Approach for Using Hybrid Ensemble Methods for Diabetes Detection](https://doi.org/10.4018/979-8-3693-2260-4.ch001)**<br>
 Md Sakir Ahmed, Abhijit Bora. Book chapter, IGI Global, 2024.
 
-Compares single classifiers with a stacked model that learns how to combine them.
+Looks at how hybrid models can be used to detect diabetes. The hybrid model is built with a stacking classifier, which combines several models, and is compared in depth with the traditional approach.
+
+Stacked models can be more accurate than a single classifier. The chapter puts this down to handling noisy data better, better hyperparameter tuning, adaptability and generalization. The motivation is to find newer ways to assess risk factors and catch diabetes early, alongside existing methods such as urine and random blood sugar tests.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./figures/stacking-dark.svg">
