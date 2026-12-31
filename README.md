@@ -43,11 +43,14 @@ Lets me walk away from my desk while an experiment runs. The notebook runs on a 
 
 ### Paper family
 
-I built four Android apps for everyday use. They all work offline on Android 8.0 or later, with no ads or tracking.
+I built four Android apps for everyday usage and are centered around privacy, no ads and no tracking policy. They all work offline on Android 8.0 or later.
+I am currently working on a launcher as well and finishing up with the themes as I am designing them from scratch to cater to other individuals. The main issue is that the alternatives that are present are either paid, full of ads, request too many permissions, or they have ambiguous data handling policies. Moreover, the details on google play are declared by the developers themselves which makes it hard to trust such applications so I resorted to developing my own applications as per my needs. In this pursuit I thought of making a small open source family of softwares.
+
 
 #### <img src="./figures/paperwren.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;[PaperWren](https://github.com/nemesis720/paperwren) · Music
 
-Play music from a folder on your phone while a field of grass moves in time with the song. Build playlists, adjust the equalizer, change album art and edit MP3 or FLAC tags. [Download 0.6](https://github.com/nemesis720/paperwren/releases/tag/v0.6).
+In this app I have incorporated some of the features that I personally needed like editing the MP3 or FLAC tags, a dreamlike aesthetic of an infinite grassland which was made by using noise maps and volumetric fog. Some of the suggestions like adding an equalizer and album art came from my friends who also provided bug reports. Although those were conveyed to me directly rather than being raised as issues in this repo. 
+[Download 0.6](https://github.com/nemesis720/paperwren/releases/tag/v0.6).
 
 <table>
   <tr>
@@ -68,7 +71,7 @@ Play music from a folder on your phone while a field of grass moves in time with
 
 #### <img src="./figures/paperfin.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;[PaperFin](https://github.com/nemesis720/paperfin) · Notes
 
-Write notes and checklists, pin favorites and color-code entries. Everything stays on your device. Version 1.2.5 adds copy, cut and plain-text paste. Install over 1.2.3. If you use 1.2.2 or earlier, keep the old app installed to retain your notes. [Download 1.2.5](https://github.com/nemesis720/paperfin/releases/tag/1.2.5).
+Honestly...I didn't know about google keep and my stock android didn't have one that was built in and ad free so I made my own ;p [Download 1.2.5](https://github.com/nemesis720/paperfin/releases/tag/1.2.5).
 
 <table align="center">
   <tr>
@@ -87,7 +90,7 @@ Write notes and checklists, pin favorites and color-code entries. Everything sta
 
 #### <img src="./figures/papermoth.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;[PaperMoth](https://github.com/nemesis720/papermoth) · Keyboard
 
-Type with offline English suggestions, undo a correction with backspace or slide along the space bar to move the cursor. Only words you explicitly add go into your personal dictionary. [Download 0.6](https://github.com/nemesis720/papermoth/releases/tag/v0.6).
+A simple keyboard that doesn't store your data cause why not? [Download 0.6](https://github.com/nemesis720/papermoth/releases/tag/v0.6).
 
 <details>
 <summary>Preview the four keyboard themes</summary>
@@ -100,7 +103,7 @@ Type with offline English suggestions, undo a correction with backspace or slide
 
 #### <img src="./figures/papershell.svg" width="36" height="36" align="absmiddle" alt=""> &nbsp;[PaperShell](https://github.com/nemesis720/papershell) · App lock
 
-Lock selected apps with your phone’s screen lock or a separate PIN. PaperShell uses Android’s accessibility service to detect when a protected app opens. You enable that access during setup. [Download 0.4](https://github.com/nemesis720/papershell/releases/tag/v0.4).
+The available alternatives of app locks are generally filled with ads and again we are granting accessibility and permissions like "drawing over other apps" which raises privacy issues. So I made this open source alternative so that people can use it and see the source code themselves and verify the privacy aspect.[Download 0.4](https://github.com/nemesis720/papershell/releases/tag/v0.4).
 
 <br>
 
