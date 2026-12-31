@@ -66,13 +66,18 @@ A tiny offline Android music player (92 KB) with a live OpenGL grass field that 
 
 A notes app for Android that asks for no permissions and never goes online. There's no backup either, so uninstalling it deletes your notes. [Download 1.2.2](https://github.com/nemesis720/paperfin/releases/tag/1.2.2).
 
-<a href="https://github.com/nemesis720/paperfin"><img width="100%" src="./figures/paperfin.webp" alt="Pixel art for PaperFin: a pond at night seen from above, with a cream and rust koi gliding past the moon's reflection between lily pads"></a>
-
-<details>
-<summary>Screenshots</summary>
-<br>
-<a href="https://github.com/nemesis720/paperfin"><img width="100%" src="./screenshots/paperfin.webp" alt="PaperFin: the empty notebook with its low-poly fish, a list of notes, and the editor"></a>
-</details>
+<table>
+  <tr>
+    <th>Welcome</th>
+    <th>Notes</th>
+    <th>Editor</th>
+  </tr>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/nemesis720/paperfin/fa2d5832bac5f3721aecbe8be731abe4c73b6151/screenshots/welcome-dark.webp" alt="PaperFin welcome screen in the dark theme, with a teal low-poly fish" width="190"></td>
+    <td><img src="https://raw.githubusercontent.com/nemesis720/paperfin/fa2d5832bac5f3721aecbe8be731abe4c73b6151/screenshots/notes-dark.webp" alt="PaperFin notes list in the dark theme, with colored notes and a checklist" width="190"></td>
+    <td><img src="https://raw.githubusercontent.com/nemesis720/paperfin/fa2d5832bac5f3721aecbe8be731abe4c73b6151/screenshots/editor-dark.webp" alt="PaperFin editor in the dark theme, showing a saved sample note" width="190"></td>
+  </tr>
+</table>
 
 <br>
 
